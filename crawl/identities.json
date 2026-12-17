@@ -1,0 +1,84 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6"
+      }
+    },
+    {
+      "id": "type:/legal-notice",
+      "kind": "page-type",
+      "introducedAt": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6",
+      "cls": "LegalNoticePage",
+      "patterns": [
+        "/legal-notice"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6"
+      }
+    },
+    {
+      "id": "type:/contact",
+      "kind": "page-type",
+      "introducedAt": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6",
+      "cls": "ContactPage",
+      "patterns": [
+        "/contact"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "a6c3381a8359616575deca66802f0fcb807a0603523e765ee49b16106a204ae6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "9ad35b33a5d104bec535dc5ab19293c642facc39",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-17T17:37:07.707Z",
+  "command": "suite-builder build https://www.reserv.com/",
+  "templates": "crawl/www.reserv.com.templates.json",
+  "crawl": "crawl/www.reserv.com.crawl.json",
+  "crawlFileSaved": "2026-12-17T17:37:07.348Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "a6c3381a83596165",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ]
+}

@@ -1,0 +1,3589 @@
+{
+  "version": 2,
+  "crawl": {
+    "file": "crawl/www.reserv.com.crawl.json",
+    "sha256": "0c99ef5ed69cbb4f97f98f45ed925427e29c33e332f4b44fd01f8a3107c0c106"
+  },
+  "entities": {
+    "type:/": {
+      "kind": "type",
+      "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]",
+      "facts": [
+        "page HomePage",
+        "page HomePage opens ()",
+        "page HomePage url-shapes /",
+        "page HomePage doors click, read, verify",
+        "page HomePage settles 200",
+        "page HomePage title is \"We create Data Advantages for MGAs - Reserv\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 39,
+          "fact": "page HomePage",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 60,
+          "fact": "page HomePage opens ()",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 67,
+          "fact": "page HomePage url-shapes /",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 39,
+          "fact": "page HomePage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 101,
+          "fact": "page HomePage settles 200",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 46,
+          "fact": "page HomePage title is \"We create Data Advantages for MGAs - Reserv\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "control:/:SHOW_SLIDE_1_OF_3_BUTTON": {
+      "kind": "control",
+      "why": "seen on /: button \"Show slide 1 of 3\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page HomePage element SHOW_SLIDE_1_OF_3_BUTTON role button \"Show slide 1 of 3\"",
+        "page HomePage click showSlide1Of3 on SHOW_SLIDE_1_OF_3_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 51,
+          "fact": "page HomePage element SHOW_SLIDE_1_OF_3_BUTTON role button \"Show slide 1 of 3\"",
+          "why": "seen on /: button \"Show slide 1 of 3\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/actions/HomeClickActions.java",
+          "line": 26,
+          "fact": "page HomePage click showSlide1Of3 on SHOW_SLIDE_1_OF_3_BUTTON",
+          "why": "seen on /: button \"Show slide 1 of 3\""
+        }
+      ]
+    },
+    "control:/:SHOW_SLIDE_2_OF_3_BUTTON": {
+      "kind": "control",
+      "why": "seen on /: button \"Show slide 2 of 3\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page HomePage element SHOW_SLIDE_2_OF_3_BUTTON role button \"Show slide 2 of 3\"",
+        "page HomePage click showSlide2Of3 on SHOW_SLIDE_2_OF_3_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 55,
+          "fact": "page HomePage element SHOW_SLIDE_2_OF_3_BUTTON role button \"Show slide 2 of 3\"",
+          "why": "seen on /: button \"Show slide 2 of 3\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/actions/HomeClickActions.java",
+          "line": 35,
+          "fact": "page HomePage click showSlide2Of3 on SHOW_SLIDE_2_OF_3_BUTTON",
+          "why": "seen on /: button \"Show slide 2 of 3\""
+        }
+      ]
+    },
+    "control:/:SHOW_SLIDE_3_OF_3_BUTTON": {
+      "kind": "control",
+      "why": "seen on /: button \"Show slide 3 of 3\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page HomePage element SHOW_SLIDE_3_OF_3_BUTTON role button \"Show slide 3 of 3\"",
+        "page HomePage click showSlide3Of3 on SHOW_SLIDE_3_OF_3_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 59,
+          "fact": "page HomePage element SHOW_SLIDE_3_OF_3_BUTTON role button \"Show slide 3 of 3\"",
+          "why": "seen on /: button \"Show slide 3 of 3\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/actions/HomeClickActions.java",
+          "line": 44,
+          "fact": "page HomePage click showSlide3Of3 on SHOW_SLIDE_3_OF_3_BUTTON",
+          "why": "seen on /: button \"Show slide 3 of 3\""
+        }
+      ]
+    },
+    "structure:/:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page HomePage structure MAIN_HEADING xpath //h1",
+        "page HomePage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 45,
+          "fact": "page HomePage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 50,
+          "fact": "page HomePage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page HomePage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 47,
+          "fact": "page HomePage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/:We createData Advantages": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page HomePage loaded-when \"We createData Advantages\"",
+        "page HomePage check \"We createData Advantages\" spelled \"We createData Advantages\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomePage.java",
+          "line": 50,
+          "fact": "page HomePage loaded-when \"We createData Advantages\"",
+          "why": "every page of HomePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 22,
+          "fact": "page HomePage check \"We createData Advantages\" spelled \"We createData Advantages\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:Powerful Solutions": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"Powerful Solutions\" spelled \"Powerful Solutions\" by role heading \"Powerful Solutions\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 24,
+          "fact": "page HomePage check \"Powerful Solutions\" spelled \"Powerful Solutions\" by role heading \"Powerful Solutions\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:P&C Focus": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"P&C Focus\" spelled \"P&C Focus\" by role heading \"P&C Focus\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 28,
+          "fact": "page HomePage check \"P&C Focus\" spelled \"P&C Focus\" by role heading \"P&C Focus\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:Analytics and Reporting": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"Analytics and Reporting\" spelled \"Analytics and Reporting\" by role heading \"Analytics and Reporting\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 31,
+          "fact": "page HomePage check \"Analytics and Reporting\" spelled \"Analytics and Reporting\" by role heading \"Analytics and Reporting\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:Global Reach": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"Global Reach\" spelled \"Global Reach\" by role heading \"Global Reach\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 35,
+          "fact": "page HomePage check \"Global Reach\" spelled \"Global Reach\" by role heading \"Global Reach\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/:AI-Driven Engine": {
+      "kind": "check",
+      "why": "every page of HomePage the crawl read showed it (1 page)",
+      "facts": [
+        "page HomePage check \"AI-Driven Engine\" spelled \"AI-Driven Engine\" by role heading \"AI-Driven Engine\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/home/HomeElements.java",
+          "line": 39,
+          "fact": "page HomePage check \"AI-Driven Engine\" spelled \"AI-Driven Engine\" by role heading \"AI-Driven Engine\"",
+          "why": "every page of HomePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/legal-notice": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /privacy-policy, shares 89% of its layout and 7% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page LegalNoticePage",
+        "page LegalNoticePage opens ()",
+        "page LegalNoticePage url-shapes /legal-notice",
+        "page LegalNoticePage doors read, verify",
+        "page LegalNoticePage settles 100",
+        "page LegalNoticePage title is \"Legal Notice\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 37,
+          "fact": "page LegalNoticePage",
+          "why": "no other page read is enough like it (the closest, /privacy-policy, shares 89% of its layout and 7% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 57,
+          "fact": "page LegalNoticePage opens ()",
+          "why": "no other page read is enough like it (the closest, /privacy-policy, shares 89% of its layout and 7% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 64,
+          "fact": "page LegalNoticePage url-shapes /legal-notice",
+          "why": "no other page read is enough like it (the closest, /privacy-policy, shares 89% of its layout and 7% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 37,
+          "fact": "page LegalNoticePage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 99,
+          "fact": "page LegalNoticePage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 43,
+          "fact": "page LegalNoticePage title is \"Legal Notice\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "structure:/legal-notice:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page LegalNoticePage structure MAIN_HEADING xpath //h1",
+        "page LegalNoticePage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 48,
+          "fact": "page LegalNoticePage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 47,
+          "fact": "page LegalNoticePage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/legal-notice:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page LegalNoticePage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 50,
+          "fact": "page LegalNoticePage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/legal-notice:Table of contents": {
+      "kind": "check",
+      "why": "every page of LegalNoticePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page LegalNoticePage loaded-when \"Table of contents\"",
+        "page LegalNoticePage check \"Table of contents\" spelled \"Table of contents\" by role heading \"Table of contents\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticePage.java",
+          "line": 47,
+          "fact": "page LegalNoticePage loaded-when \"Table of contents\"",
+          "why": "every page of LegalNoticePage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 22,
+          "fact": "page LegalNoticePage check \"Table of contents\" spelled \"Table of contents\" by role heading \"Table of contents\"",
+          "why": "every page of LegalNoticePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/legal-notice:Legal Notice": {
+      "kind": "check",
+      "why": "every page of LegalNoticePage the crawl read showed it (1 page)",
+      "facts": [
+        "page LegalNoticePage check \"Legal Notice\" spelled \"Legal Notice\" by role heading \"Legal Notice\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 26,
+          "fact": "page LegalNoticePage check \"Legal Notice\" spelled \"Legal Notice\" by role heading \"Legal Notice\"",
+          "why": "every page of LegalNoticePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/legal-notice:Terms of Use": {
+      "kind": "check",
+      "why": "every page of LegalNoticePage the crawl read showed it (1 page)",
+      "facts": [
+        "page LegalNoticePage check \"Terms of Use\" spelled \"Terms of Use\" by role heading \"Terms of Use\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 30,
+          "fact": "page LegalNoticePage check \"Terms of Use\" spelled \"Terms of Use\" by role heading \"Terms of Use\"",
+          "why": "every page of LegalNoticePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/legal-notice:Restrictions on Access and Use": {
+      "kind": "check",
+      "why": "every page of LegalNoticePage the crawl read showed it (1 page)",
+      "facts": [
+        "page LegalNoticePage check \"Restrictions on Access and Use\" spelled \"Restrictions on Access and Use\" by role heading \"Restrictions on Access and Use\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 34,
+          "fact": "page LegalNoticePage check \"Restrictions on Access and Use\" spelled \"Restrictions on Access and Use\" by role heading \"Restrictions on Access and Use\"",
+          "why": "every page of LegalNoticePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/legal-notice:User Content": {
+      "kind": "check",
+      "why": "every page of LegalNoticePage the crawl read showed it (1 page)",
+      "facts": [
+        "page LegalNoticePage check \"User Content\" spelled \"User Content\" by role heading \"User Content\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 38,
+          "fact": "page LegalNoticePage check \"User Content\" spelled \"User Content\" by role heading \"User Content\"",
+          "why": "every page of LegalNoticePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/legal-notice:Sale of Services": {
+      "kind": "check",
+      "why": "every page of LegalNoticePage the crawl read showed it (1 page)",
+      "facts": [
+        "page LegalNoticePage check \"Sale of Services\" spelled \"Sale of Services\" by role heading \"Sale of Services\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/legalnotice/LegalNoticeElements.java",
+          "line": 42,
+          "fact": "page LegalNoticePage check \"Sale of Services\" spelled \"Sale of Services\" by role heading \"Sale of Services\"",
+          "why": "every page of LegalNoticePage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/contact": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /legal-notice, shares 36% of its layout and 0% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page ContactPage",
+        "page ContactPage opens ()",
+        "page ContactPage url-shapes /contact",
+        "page ContactPage doors click, enter, read, verify, execute",
+        "page ContactPage settles 1800",
+        "page ContactPage title is \"Contact Us - Reserv\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactPage.java",
+          "line": 42,
+          "fact": "page ContactPage",
+          "why": "no other page read is enough like it (the closest, /legal-notice, shares 36% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactPage.java",
+          "line": 64,
+          "fact": "page ContactPage opens ()",
+          "why": "no other page read is enough like it (the closest, /legal-notice, shares 36% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactPage.java",
+          "line": 71,
+          "fact": "page ContactPage url-shapes /contact",
+          "why": "no other page read is enough like it (the closest, /legal-notice, shares 36% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactPage.java",
+          "line": 42,
+          "fact": "page ContactPage doors click, enter, read, verify, execute",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactPage.java",
+          "line": 106,
+          "fact": "page ContactPage settles 1800",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactPage.java",
+          "line": 51,
+          "fact": "page ContactPage title is \"Contact Us - Reserv\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "control:/contact:FIRST_NAME_INPUT": {
+      "kind": "control",
+      "why": "seen on /contact: text field \"First Name\"; the crawl trusts its locator (text field)",
+      "facts": [
+        "page ContactPage element FIRST_NAME_INPUT label \"First Name\"",
+        "page ContactPage enter firstName on FIRST_NAME_INPUT",
+        "page ContactPage clear clearFirstName on FIRST_NAME_INPUT"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 28,
+          "fact": "page ContactPage element FIRST_NAME_INPUT label \"First Name\"",
+          "why": "seen on /contact: text field \"First Name\"; the crawl trusts its locator (text field)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 26,
+          "fact": "page ContactPage enter firstName on FIRST_NAME_INPUT",
+          "why": "seen on /contact: text field \"First Name\""
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 32,
+          "fact": "page ContactPage clear clearFirstName on FIRST_NAME_INPUT",
+          "why": "seen on /contact: text field \"First Name\""
+        }
+      ]
+    },
+    "control:/contact:LAST_NAME_INPUT": {
+      "kind": "control",
+      "why": "seen on /contact: text field \"Last Name\"; the crawl trusts its locator (text field)",
+      "facts": [
+        "page ContactPage element LAST_NAME_INPUT label \"Last Name\"",
+        "page ContactPage enter lastName on LAST_NAME_INPUT",
+        "page ContactPage clear clearLastName on LAST_NAME_INPUT"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 30,
+          "fact": "page ContactPage element LAST_NAME_INPUT label \"Last Name\"",
+          "why": "seen on /contact: text field \"Last Name\"; the crawl trusts its locator (text field)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 38,
+          "fact": "page ContactPage enter lastName on LAST_NAME_INPUT",
+          "why": "seen on /contact: text field \"Last Name\""
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 44,
+          "fact": "page ContactPage clear clearLastName on LAST_NAME_INPUT",
+          "why": "seen on /contact: text field \"Last Name\""
+        }
+      ]
+    },
+    "control:/contact:EMAIL_INPUT": {
+      "kind": "control",
+      "why": "seen on /contact: email field \"Email\"; the crawl trusts its locator (email field)",
+      "facts": [
+        "page ContactPage element EMAIL_INPUT label \"Email\"",
+        "page ContactPage enter email on EMAIL_INPUT",
+        "page ContactPage clear clearEmail on EMAIL_INPUT"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 32,
+          "fact": "page ContactPage element EMAIL_INPUT label \"Email\"",
+          "why": "seen on /contact: email field \"Email\"; the crawl trusts its locator (email field)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 50,
+          "fact": "page ContactPage enter email on EMAIL_INPUT",
+          "why": "seen on /contact: email field \"Email\""
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 56,
+          "fact": "page ContactPage clear clearEmail on EMAIL_INPUT",
+          "why": "seen on /contact: email field \"Email\""
+        }
+      ]
+    },
+    "control:/contact:COMPANY_INPUT": {
+      "kind": "control",
+      "why": "seen on /contact: text field \"Company\"; the crawl trusts its locator (text field)",
+      "facts": [
+        "page ContactPage element COMPANY_INPUT label \"Company\"",
+        "page ContactPage enter company on COMPANY_INPUT",
+        "page ContactPage clear clearCompany on COMPANY_INPUT"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 34,
+          "fact": "page ContactPage element COMPANY_INPUT label \"Company\"",
+          "why": "seen on /contact: text field \"Company\"; the crawl trusts its locator (text field)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 62,
+          "fact": "page ContactPage enter company on COMPANY_INPUT",
+          "why": "seen on /contact: text field \"Company\""
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 68,
+          "fact": "page ContactPage clear clearCompany on COMPANY_INPUT",
+          "why": "seen on /contact: text field \"Company\""
+        }
+      ]
+    },
+    "control:/contact:MESSAGE_INPUT": {
+      "kind": "control",
+      "why": "seen on /contact: text area \"Message\"; the crawl trusts its locator (text area)",
+      "facts": [
+        "page ContactPage element MESSAGE_INPUT label \"Message\"",
+        "page ContactPage enter message on MESSAGE_INPUT",
+        "page ContactPage clear clearMessage on MESSAGE_INPUT"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 36,
+          "fact": "page ContactPage element MESSAGE_INPUT label \"Message\"",
+          "why": "seen on /contact: text area \"Message\"; the crawl trusts its locator (text area)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 74,
+          "fact": "page ContactPage enter message on MESSAGE_INPUT",
+          "why": "seen on /contact: text area \"Message\""
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactEnterActions.java",
+          "line": 80,
+          "fact": "page ContactPage clear clearMessage on MESSAGE_INPUT",
+          "why": "seen on /contact: text area \"Message\""
+        }
+      ]
+    },
+    "control:/contact:CONTACT_SALES_BUTTON": {
+      "kind": "control",
+      "why": "seen on /contact: button \"Contact Sales\"; the crawl trusts its locator (button)",
+      "facts": [
+        "page ContactPage element CONTACT_SALES_BUTTON role button \"Contact Sales\"",
+        "page ContactPage click contactSales on CONTACT_SALES_BUTTON"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 38,
+          "fact": "page ContactPage element CONTACT_SALES_BUTTON role button \"Contact Sales\"",
+          "why": "seen on /contact: button \"Contact Sales\"; the crawl trusts its locator (button)"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/actions/ContactClickActions.java",
+          "line": 26,
+          "fact": "page ContactPage click contactSales on CONTACT_SALES_BUTTON",
+          "why": "seen on /contact: button \"Contact Sales\""
+        }
+      ]
+    },
+    "form:/contact:a form": {
+      "kind": "form",
+      "why": "an unnamed form the crawl saw; filled, never sent",
+      "facts": [
+        "page ContactPage task fillForm takes ContactForm enters firstName, lastName, email, company, message",
+        "page ContactPage record ContactForm firstName=\"Test First Name\" lastName=\"Test Last Name\" email=\"test@example.com\" company=\"Test Company\" message=\"A test from the suite: please ignore.\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactTasks.java",
+          "line": 27,
+          "fact": "page ContactPage task fillForm takes ContactForm enters firstName, lastName, email, company, message",
+          "why": "an unnamed form the crawl saw; filled, never sent"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactForm.java",
+          "line": 14,
+          "fact": "page ContactPage record ContactForm firstName=\"Test First Name\" lastName=\"Test Last Name\" email=\"test@example.com\" company=\"Test Company\" message=\"A test from the suite: please ignore.\"",
+          "why": "an unnamed form's fields in page order, each sample plausible for its kind"
+        }
+      ]
+    },
+    "structure:/contact:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page ContactPage structure MAIN_HEADING xpath //h1",
+        "page ContactPage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 22,
+          "fact": "page ContactPage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactPage.java",
+          "line": 55,
+          "fact": "page ContactPage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/contact:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page ContactPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/contact/ContactElements.java",
+          "line": 24,
+          "fact": "page ContactPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "type:/about": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /, shares 48% of its layout and 48% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page AboutPage",
+        "page AboutPage opens ()",
+        "page AboutPage url-shapes /about",
+        "page AboutPage doors read, verify",
+        "page AboutPage settles 100",
+        "page AboutPage title is \"Redefining the claims experience - Reserv\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 37,
+          "fact": "page AboutPage",
+          "why": "no other page read is enough like it (the closest, /, shares 48% of its layout and 48% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 57,
+          "fact": "page AboutPage opens ()",
+          "why": "no other page read is enough like it (the closest, /, shares 48% of its layout and 48% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 64,
+          "fact": "page AboutPage url-shapes /about",
+          "why": "no other page read is enough like it (the closest, /, shares 48% of its layout and 48% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 37,
+          "fact": "page AboutPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 98,
+          "fact": "page AboutPage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 43,
+          "fact": "page AboutPage title is \"Redefining the claims experience - Reserv\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "structure:/about:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page AboutPage structure MAIN_HEADING xpath //h1",
+        "page AboutPage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 48,
+          "fact": "page AboutPage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 47,
+          "fact": "page AboutPage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/about:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page AboutPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 50,
+          "fact": "page AboutPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/about:Redefining the claims experience": {
+      "kind": "check",
+      "why": "every page of AboutPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page AboutPage loaded-when \"Redefining the claims experience\"",
+        "page AboutPage check \"Redefining the claims experience\" spelled \"Redefining the claims experience\" by role heading \"Redefining the claims experience\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutPage.java",
+          "line": 47,
+          "fact": "page AboutPage loaded-when \"Redefining the claims experience\"",
+          "why": "every page of AboutPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 22,
+          "fact": "page AboutPage check \"Redefining the claims experience\" spelled \"Redefining the claims experience\" by role heading \"Redefining the claims experience\"",
+          "why": "every page of AboutPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/about:Why We Exist": {
+      "kind": "check",
+      "why": "every page of AboutPage the crawl read showed it (1 page)",
+      "facts": [
+        "page AboutPage check \"Why We Exist\" spelled \"Why We Exist\" by role heading \"Why We Exist\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 26,
+          "fact": "page AboutPage check \"Why We Exist\" spelled \"Why We Exist\" by role heading \"Why We Exist\"",
+          "why": "every page of AboutPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/about:Dated technology": {
+      "kind": "check",
+      "why": "every page of AboutPage the crawl read showed it (1 page)",
+      "facts": [
+        "page AboutPage check \"Dated technology\" spelled \"Dated technology\" by role heading \"Dated technology\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 30,
+          "fact": "page AboutPage check \"Dated technology\" spelled \"Dated technology\" by role heading \"Dated technology\"",
+          "why": "every page of AboutPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/about:Limited data": {
+      "kind": "check",
+      "why": "every page of AboutPage the crawl read showed it (1 page)",
+      "facts": [
+        "page AboutPage check \"Limited data\" spelled \"Limited data\" by role heading \"Limited data\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 34,
+          "fact": "page AboutPage check \"Limited data\" spelled \"Limited data\" by role heading \"Limited data\"",
+          "why": "every page of AboutPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/about:Talent drag": {
+      "kind": "check",
+      "why": "every page of AboutPage the crawl read showed it (1 page)",
+      "facts": [
+        "page AboutPage check \"Talent drag\" spelled \"Talent drag\" by role heading \"Talent drag\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 38,
+          "fact": "page AboutPage check \"Talent drag\" spelled \"Talent drag\" by role heading \"Talent drag\"",
+          "why": "every page of AboutPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/about:Poor customer service": {
+      "kind": "check",
+      "why": "every page of AboutPage the crawl read showed it (1 page)",
+      "facts": [
+        "page AboutPage check \"Poor customer service\" spelled \"Poor customer service\" by role heading \"Poor customer service\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/about/AboutElements.java",
+          "line": 42,
+          "fact": "page AboutPage check \"Poor customer service\" spelled \"Poor customer service\" by role heading \"Poor customer service\"",
+          "why": "every page of AboutPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/careers": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /about, shares 55% of its layout and 0% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page CareersPage",
+        "page CareersPage opens ()",
+        "page CareersPage url-shapes /careers",
+        "page CareersPage doors read, verify",
+        "page CareersPage settles 100",
+        "page CareersPage title is \"Join our Squad - Reserv\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 37,
+          "fact": "page CareersPage",
+          "why": "no other page read is enough like it (the closest, /about, shares 55% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 57,
+          "fact": "page CareersPage opens ()",
+          "why": "no other page read is enough like it (the closest, /about, shares 55% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 64,
+          "fact": "page CareersPage url-shapes /careers",
+          "why": "no other page read is enough like it (the closest, /about, shares 55% of its layout and 0% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 37,
+          "fact": "page CareersPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 99,
+          "fact": "page CareersPage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 43,
+          "fact": "page CareersPage title is \"Join our Squad - Reserv\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "structure:/careers:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page CareersPage structure MAIN_HEADING xpath //h1",
+        "page CareersPage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 47,
+          "fact": "page CareersPage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 47,
+          "fact": "page CareersPage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/careers:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page CareersPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 49,
+          "fact": "page CareersPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/careers:Join our squad!": {
+      "kind": "check",
+      "why": "every page of CareersPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page CareersPage loaded-when \"Join our squad!\"",
+        "page CareersPage check \"Join our squad!\" spelled \"Join our squad!\" by role heading \"Join our squad!\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersPage.java",
+          "line": 47,
+          "fact": "page CareersPage loaded-when \"Join our squad!\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 22,
+          "fact": "page CareersPage check \"Join our squad!\" spelled \"Join our squad!\" by role heading \"Join our squad!\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/careers:Our Mission": {
+      "kind": "check",
+      "why": "every page of CareersPage the crawl read showed it (1 page)",
+      "facts": [
+        "page CareersPage check \"Our Mission\" spelled \"Our Mission\" by role heading \"Our Mission\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 26,
+          "fact": "page CareersPage check \"Our Mission\" spelled \"Our Mission\" by role heading \"Our Mission\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/careers:Our Values": {
+      "kind": "check",
+      "why": "every page of CareersPage the crawl read showed it (1 page)",
+      "facts": [
+        "page CareersPage check \"Our Values\" spelled \"Our Values\" by role heading \"Our Values\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 30,
+          "fact": "page CareersPage check \"Our Values\" spelled \"Our Values\" by role heading \"Our Values\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/careers:Automate the mundane, humanize the complex": {
+      "kind": "check",
+      "why": "every page of CareersPage the crawl read showed it (1 page)",
+      "facts": [
+        "page CareersPage check \"Automate the mundane, humanize the complex\" spelled \"Automate the mundane, humanize the complex\" by role heading \"Automate the mundane, humanize the complex\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 33,
+          "fact": "page CareersPage check \"Automate the mundane, humanize the complex\" spelled \"Automate the mundane, humanize the complex\" by role heading \"Automate the mundane, humanize the complex\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/careers:Positively impact everyone": {
+      "kind": "check",
+      "why": "every page of CareersPage the crawl read showed it (1 page)",
+      "facts": [
+        "page CareersPage check \"Positively impact everyone\" spelled \"Positively impact everyone\" by role heading \"Positively impact everyone\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 37,
+          "fact": "page CareersPage check \"Positively impact everyone\" spelled \"Positively impact everyone\" by role heading \"Positively impact everyone\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/careers:Create solutions not workarounds": {
+      "kind": "check",
+      "why": "every page of CareersPage the crawl read showed it (1 page)",
+      "facts": [
+        "page CareersPage check \"Create solutions not workarounds\" spelled \"Create solutions not workarounds\" by role heading \"Create solutions not workarounds\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/careers/CareersElements.java",
+          "line": 41,
+          "fact": "page CareersPage check \"Create solutions not workarounds\" spelled \"Create solutions not workarounds\" by role heading \"Create solutions not workarounds\"",
+          "why": "every page of CareersPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "type:/privacy-policy": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /legal-notice, shares 89% of its layout and 7% of its headings) [rules: unlike-others]",
+      "facts": [
+        "page PrivacyPolicyPage",
+        "page PrivacyPolicyPage opens ()",
+        "page PrivacyPolicyPage url-shapes /privacy-policy",
+        "page PrivacyPolicyPage doors read, verify",
+        "page PrivacyPolicyPage settles 100",
+        "page PrivacyPolicyPage title is \"Privacy Policy\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 38,
+          "fact": "page PrivacyPolicyPage",
+          "why": "no other page read is enough like it (the closest, /legal-notice, shares 89% of its layout and 7% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 58,
+          "fact": "page PrivacyPolicyPage opens ()",
+          "why": "no other page read is enough like it (the closest, /legal-notice, shares 89% of its layout and 7% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 65,
+          "fact": "page PrivacyPolicyPage url-shapes /privacy-policy",
+          "why": "no other page read is enough like it (the closest, /legal-notice, shares 89% of its layout and 7% of its headings) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 38,
+          "fact": "page PrivacyPolicyPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 100,
+          "fact": "page PrivacyPolicyPage settles 100",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 44,
+          "fact": "page PrivacyPolicyPage title is \"Privacy Policy\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "structure:/privacy-policy:main-heading": {
+      "kind": "structure",
+      "why": "its page read has one main heading (h1), whatever it says",
+      "facts": [
+        "page PrivacyPolicyPage structure MAIN_HEADING xpath //h1",
+        "page PrivacyPolicyPage loaded-when MAIN_HEADING"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 54,
+          "fact": "page PrivacyPolicyPage structure MAIN_HEADING xpath //h1",
+          "why": "its page read has one main heading (h1), whatever it says"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 48,
+          "fact": "page PrivacyPolicyPage loaded-when MAIN_HEADING",
+          "why": "its page read has one main heading (h1), whatever it says; structure before copy"
+        }
+      ]
+    },
+    "structure:/privacy-policy:main-region": {
+      "kind": "structure",
+      "why": "its page read shows a main region",
+      "facts": [
+        "page PrivacyPolicyPage structure MAIN_REGION xpath //main | //*[@role='main']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 56,
+          "fact": "page PrivacyPolicyPage structure MAIN_REGION xpath //main | //*[@role='main']",
+          "why": "its page read shows a main region"
+        }
+      ]
+    },
+    "check:/privacy-policy:Table of contents": {
+      "kind": "check",
+      "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks",
+      "facts": [
+        "page PrivacyPolicyPage loaded-when \"Table of contents\"",
+        "page PrivacyPolicyPage check \"Table of contents\" spelled \"Table of contents\" by role heading \"Table of contents\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 48,
+          "fact": "page PrivacyPolicyPage loaded-when \"Table of contents\"",
+          "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page); isLoaded() waits for the first 2 checks"
+        },
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 22,
+          "fact": "page PrivacyPolicyPage check \"Table of contents\" spelled \"Table of contents\" by role heading \"Table of contents\"",
+          "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/privacy-policy:PRIVACY POLICY": {
+      "kind": "check",
+      "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)",
+      "facts": [
+        "page PrivacyPolicyPage check \"PRIVACY POLICY\" spelled \"PRIVACY POLICY\" by role heading \"PRIVACY POLICY\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 26,
+          "fact": "page PrivacyPolicyPage check \"PRIVACY POLICY\" spelled \"PRIVACY POLICY\" by role heading \"PRIVACY POLICY\"",
+          "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/privacy-policy:WHAT INFORMATION DO WE COLLECT?": {
+      "kind": "check",
+      "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)",
+      "facts": [
+        "page PrivacyPolicyPage check \"WHAT INFORMATION DO WE COLLECT?\" spelled \"WHAT INFORMATION DO WE COLLECT?\" by role heading \"WHAT INFORMATION DO WE COLLECT?\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 30,
+          "fact": "page PrivacyPolicyPage check \"WHAT INFORMATION DO WE COLLECT?\" spelled \"WHAT INFORMATION DO WE COLLECT?\" by role heading \"WHAT INFORMATION DO WE COLLECT?\"",
+          "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/privacy-policy:HOW DO WE PROCESS YOUR INFORMATION?": {
+      "kind": "check",
+      "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)",
+      "facts": [
+        "page PrivacyPolicyPage check \"HOW DO WE PROCESS YOUR INFORMATION?\" spelled \"HOW DO WE PROCESS YOUR INFORMATION?\" by role heading \"HOW DO WE PROCESS YOUR INFORMATION?\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 34,
+          "fact": "page PrivacyPolicyPage check \"HOW DO WE PROCESS YOUR INFORMATION?\" spelled \"HOW DO WE PROCESS YOUR INFORMATION?\" by role heading \"HOW DO WE PROCESS YOUR INFORMATION?\"",
+          "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/privacy-policy:WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?": {
+      "kind": "check",
+      "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)",
+      "facts": [
+        "page PrivacyPolicyPage check \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\" spelled \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\" by role heading \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 41,
+          "fact": "page PrivacyPolicyPage check \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\" spelled \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\" by role heading \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\"",
+          "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "check:/privacy-policy:WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?": {
+      "kind": "check",
+      "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)",
+      "facts": [
+        "page PrivacyPolicyPage check \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\" spelled \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\" by role heading \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/privacypolicy/PrivacyPolicyElements.java",
+          "line": 48,
+          "fact": "page PrivacyPolicyPage check \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\" spelled \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\" by role heading \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\"",
+          "why": "every page of PrivacyPolicyPage the crawl read showed it (1 page)"
+        }
+      ]
+    },
+    "run:timings": {
+      "kind": "run",
+      "why": "each page load timed: the same rows in every framework",
+      "facts": [
+        "run timings columns test,page,path,ready_ms,first_byte_ms,dom_loaded_ms,load_ms,after_load_ms,crawl_after_load_ms,slow"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/core/Timings.java",
+          "line": 42,
+          "fact": "run timings columns test,page,path,ready_ms,first_byte_ms,dom_loaded_ms,load_ms,after_load_ms,crawl_after_load_ms,slow",
+          "why": "each page load timed: the same rows in every framework"
+        }
+      ]
+    },
+    "run:api-timings": {
+      "kind": "run",
+      "why": "each API call timed: the same rows in every framework",
+      "facts": [
+        "run api timings columns test,call,status,ms,previous_ms,slow"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/core/Timings.java",
+          "line": 52,
+          "fact": "run api timings columns test,call,status,ms,previous_ms,slow",
+          "why": "each API call timed: the same rows in every framework"
+        }
+      ]
+    },
+    "menu:header:/about": {
+      "kind": "menu",
+      "why": "a header link seen on /",
+      "facts": [
+        "menu about -> AboutPage clicks /about"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 41,
+          "fact": "menu about -> AboutPage clicks /about",
+          "why": "a header link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/about": {
+      "kind": "menu-link",
+      "why": "a header link seen on /; found by its address in the header",
+      "facts": [
+        "menu header ABOUT_LINK at /about xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/about']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/HeaderElements.java",
+          "line": 18,
+          "fact": "menu header ABOUT_LINK at /about xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/about']",
+          "why": "a header link seen on /; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/careers": {
+      "kind": "menu",
+      "why": "a header link seen on /",
+      "facts": [
+        "menu careers -> CareersPage clicks /careers"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 48,
+          "fact": "menu careers -> CareersPage clicks /careers",
+          "why": "a header link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/careers": {
+      "kind": "menu-link",
+      "why": "a header link seen on /; found by its address in the header",
+      "facts": [
+        "menu header CAREERS_LINK at /careers xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/careers']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/HeaderElements.java",
+          "line": 20,
+          "fact": "menu header CAREERS_LINK at /careers xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/careers']",
+          "why": "a header link seen on /; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/contact": {
+      "kind": "menu",
+      "why": "a header link seen on /",
+      "facts": [
+        "menu contact -> ContactPage clicks /contact"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 55,
+          "fact": "menu contact -> ContactPage clicks /contact",
+          "why": "a header link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/contact": {
+      "kind": "menu-link",
+      "why": "a header link seen on /; found by its address in the header",
+      "facts": [
+        "menu header CONTACT_SALES_LINK at /contact xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/contact']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/HeaderElements.java",
+          "line": 22,
+          "fact": "menu header CONTACT_SALES_LINK at /contact xpath (//header|//nav|//*[@role='banner' or @role='navigation'])//a[@href='/contact']",
+          "why": "a header link seen on /; found by its address in the header"
+        }
+      ]
+    },
+    "menu:footer:/help-with-existing-claim": {
+      "kind": "menu",
+      "why": "a footer link seen on /, inside a dropdown",
+      "facts": [
+        "menu helpWithYourExistingClaim -> /help-with-existing-claim visits /help-with-existing-claim"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 75,
+          "fact": "menu helpWithYourExistingClaim -> /help-with-existing-claim visits /help-with-existing-claim",
+          "why": "a footer link seen on /, inside a dropdown"
+        }
+      ]
+    },
+    "menu-link:footer:/help-with-existing-claim": {
+      "kind": "menu-link",
+      "why": "a footer link seen on /, inside a dropdown; found by its address in the footer",
+      "facts": [
+        "menu footer HELP_WITH_YOUR_EXISTING_CLAIM_LINK at /help-with-existing-claim xpath (//footer|//*[@role='contentinfo'])//a[@href='/help-with-existing-claim']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/footer/FooterElements.java",
+          "line": 15,
+          "fact": "menu footer HELP_WITH_YOUR_EXISTING_CLAIM_LINK at /help-with-existing-claim xpath (//footer|//*[@role='contentinfo'])//a[@href='/help-with-existing-claim']",
+          "why": "a footer link seen on /, inside a dropdown; found by its address in the footer"
+        }
+      ]
+    },
+    "menu:footer:/privacy-policy": {
+      "kind": "menu",
+      "why": "a footer link seen on /",
+      "facts": [
+        "menu privacyPolicy -> PrivacyPolicyPage clicks /privacy-policy"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 84,
+          "fact": "menu privacyPolicy -> PrivacyPolicyPage clicks /privacy-policy",
+          "why": "a footer link seen on /"
+        }
+      ]
+    },
+    "menu-link:footer:/privacy-policy": {
+      "kind": "menu-link",
+      "why": "a footer link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu footer COMPLAINTS_LINK at /privacy-policy role link \"Complaints\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/footer/FooterElements.java",
+          "line": 18,
+          "fact": "menu footer COMPLAINTS_LINK at /privacy-policy role link \"Complaints\"",
+          "why": "a footer link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:footer:/legal-notice": {
+      "kind": "menu",
+      "why": "a footer link seen on /",
+      "facts": [
+        "menu legalNotice -> LegalNoticePage clicks /legal-notice"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 91,
+          "fact": "menu legalNotice -> LegalNoticePage clicks /legal-notice",
+          "why": "a footer link seen on /"
+        }
+      ]
+    },
+    "menu-link:footer:/legal-notice": {
+      "kind": "menu-link",
+      "why": "a footer link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu footer TERMS_CONDITIONS_LINK at /legal-notice role link \"Terms & Conditions\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/footer/FooterElements.java",
+          "line": 21,
+          "fact": "menu footer TERMS_CONDITIONS_LINK at /legal-notice role link \"Terms & Conditions\"",
+          "why": "a footer link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/": {
+      "kind": "menu",
+      "why": "a header link seen on /legal-notice",
+      "facts": [
+        "menu home -> HomePage clicks /"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 62,
+          "fact": "menu home -> HomePage clicks /",
+          "why": "a header link seen on /legal-notice"
+        }
+      ]
+    },
+    "menu-link:header:/": {
+      "kind": "menu-link",
+      "why": "a header link seen on /legal-notice; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header HOME_LINK at / role link \"home\""
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/pages/header/HeaderElements.java",
+          "line": 25,
+          "fact": "menu header HOME_LINK at / role link \"home\"",
+          "why": "a header link seen on /legal-notice; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "test:smoke:/": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke HomePage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 40,
+          "fact": "test smoke HomePage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/legal-notice": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke LegalNoticePage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 48,
+          "fact": "test smoke LegalNoticePage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/contact": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke ContactPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 56,
+          "fact": "test smoke ContactPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/about": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke AboutPage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 64,
+          "fact": "test smoke AboutPage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/careers": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke CareersPage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 72,
+          "fact": "test smoke CareersPage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/privacy-policy": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke PrivacyPolicyPage opens 1 of 1 proof headings"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 80,
+          "fact": "test smoke PrivacyPolicyPage opens 1 of 1 proof headings",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:menu:header:/about": {
+      "kind": "test",
+      "why": "the header link \"About\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() about then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/NavigationTest.java",
+          "line": 26,
+          "fact": "test menu follow HomePage() about then loaded",
+          "why": "the header link \"About\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:header:/careers": {
+      "kind": "test",
+      "why": "the header link \"Careers\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() careers then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/NavigationTest.java",
+          "line": 34,
+          "fact": "test menu follow HomePage() careers then loaded",
+          "why": "the header link \"Careers\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:header:/contact": {
+      "kind": "test",
+      "why": "the header link \"Contact Sales\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() contact then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/NavigationTest.java",
+          "line": 42,
+          "fact": "test menu follow HomePage() contact then loaded",
+          "why": "the header link \"Contact Sales\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:footer:/help-with-existing-claim": {
+      "kind": "test",
+      "why": "the footer link \"Help with your existing claim\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /help-with-existing-claim"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/MenuTest.java",
+          "line": 34,
+          "fact": "test menu answer /help-with-existing-claim",
+          "why": "the footer link \"Help with your existing claim\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:footer:/privacy-policy": {
+      "kind": "test",
+      "why": "the footer link \"Complaints\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() privacyPolicy then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/NavigationTest.java",
+          "line": 50,
+          "fact": "test menu follow HomePage() privacyPolicy then loaded",
+          "why": "the footer link \"Complaints\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:footer:/legal-notice": {
+      "kind": "test",
+      "why": "the footer link \"Terms & Conditions\", shown on the page: followed",
+      "facts": [
+        "test menu follow HomePage() legalNotice then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/NavigationTest.java",
+          "line": 58,
+          "fact": "test menu follow HomePage() legalNotice then loaded",
+          "why": "the footer link \"Terms & Conditions\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:menu:header:/": {
+      "kind": "test",
+      "why": "the header link \"home\", shown on the page: followed",
+      "facts": [
+        "test menu follow LegalNoticePage() home then loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/NavigationTest.java",
+          "line": 66,
+          "fact": "test menu follow LegalNoticePage() home then loaded",
+          "why": "the header link \"home\", shown on the page: followed"
+        }
+      ]
+    },
+    "test:form:/contact:a form": {
+      "kind": "test",
+      "why": "an unnamed form the crawl saw: shown and empty, and the browser will not send it empty (its required attribute); nothing typed or sent",
+      "facts": [
+        "test form ContactPage() empty FIRST_NAME_INPUT, LAST_NAME_INPUT, EMAIL_INPUT, COMPANY_INPUT, MESSAGE_INPUT shows CONTACT_SALES_BUTTON refuses FIRST_NAME_INPUT"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 88,
+          "fact": "test form ContactPage() empty FIRST_NAME_INPUT, LAST_NAME_INPUT, EMAIL_INPUT, COMPANY_INPUT, MESSAGE_INPUT shows CONTACT_SALES_BUTTON refuses FIRST_NAME_INPUT",
+          "why": "an unnamed form the crawl saw: shown and empty, and the browser will not send it empty (its required attribute); nothing typed or sent"
+        }
+      ]
+    },
+    "test:example:/contact": {
+      "kind": "test",
+      "why": "the worked example: its form has the fewest fields of any page's; a plain test written as a person would, nothing sent",
+      "facts": [
+        "test example ContactPage() refuses FIRST_NAME_INPUT fills fillForm with ContactForm.sample() holds FIRST_NAME_INPUT, LAST_NAME_INPUT, EMAIL_INPUT, COMPANY_INPUT, MESSAGE_INPUT"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/ContactFormTest.java",
+          "line": 34,
+          "fact": "test example ContactPage() refuses FIRST_NAME_INPUT fills fillForm with ContactForm.sample() holds FIRST_NAME_INPUT, LAST_NAME_INPUT, EMAIL_INPUT, COMPANY_INPUT, MESSAGE_INPUT",
+          "why": "the worked example: its form has the fewest fields of any page's; a plain test written as a person would, nothing sent"
+        }
+      ]
+    },
+    "test:one-heading:/": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading HomePage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 39,
+          "fact": "test one-heading HomePage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/legal-notice": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading LegalNoticePage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 49,
+          "fact": "test one-heading LegalNoticePage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/contact": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading ContactPage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/contact",
+          "snapshot": "crawl/pages/contact.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 59,
+          "fact": "test one-heading ContactPage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/about": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading AboutPage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/about",
+          "snapshot": "crawl/pages/about.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 69,
+          "fact": "test one-heading AboutPage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/careers": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading CareersPage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 79,
+          "fact": "test one-heading CareersPage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:one-heading:/privacy-policy": {
+      "kind": "test",
+      "why": "every page of it the crawl read had one main heading (h1)",
+      "facts": [
+        "test one-heading PrivacyPolicyPage()"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 89,
+          "fact": "test one-heading PrivacyPolicyPage()",
+          "why": "every page of it the crawl read had one main heading (h1)"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-1": {
+      "kind": "test",
+      "why": "the \"Terms of Use\" link, an in-page link a visitor sees; clicked, the address ends in #heading-1 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-1'] -> #heading-1 at (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Terms of Use']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 124,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-1'] -> #heading-1 at (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Terms of Use']",
+          "why": "the \"Terms of Use\" link, an in-page link a visitor sees; clicked, the address ends in #heading-1 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-2": {
+      "kind": "test",
+      "why": "the \"Restrictions on Access and Use\" link, an in-page link a visitor sees; clicked, the address ends in #heading-2 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-2'] -> #heading-2 at (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Restrictions on Access and Use']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 141,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-2'] -> #heading-2 at (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Restrictions on Access and Use']",
+          "why": "the \"Restrictions on Access and Use\" link, an in-page link a visitor sees; clicked, the address ends in #heading-2 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-3": {
+      "kind": "test",
+      "why": "the \"User Content\" link, an in-page link a visitor sees; clicked, the address ends in #heading-3 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-3'] -> #heading-3 at (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='User Content']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 158,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-3'] -> #heading-3 at (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='User Content']",
+          "why": "the \"User Content\" link, an in-page link a visitor sees; clicked, the address ends in #heading-3 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-4": {
+      "kind": "test",
+      "why": "the \"Sale of Services\" link, an in-page link a visitor sees; clicked, the address ends in #heading-4 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-4'] -> #heading-4 at (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Sale of Services']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 175,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-4'] -> #heading-4 at (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Sale of Services']",
+          "why": "the \"Sale of Services\" link, an in-page link a visitor sees; clicked, the address ends in #heading-4 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-5": {
+      "kind": "test",
+      "why": "the \"Changes to the Website\" link, an in-page link a visitor sees; clicked, the address ends in #heading-5 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-5'] -> #heading-5 at (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Changes to the Website']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 192,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-5'] -> #heading-5 at (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Changes to the Website']",
+          "why": "the \"Changes to the Website\" link, an in-page link a visitor sees; clicked, the address ends in #heading-5 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-6": {
+      "kind": "test",
+      "why": "the \"Indemnification\" link, an in-page link a visitor sees; clicked, the address ends in #heading-6 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-6'] -> #heading-6 at (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Indemnification']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 209,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-6'] -> #heading-6 at (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Indemnification']",
+          "why": "the \"Indemnification\" link, an in-page link a visitor sees; clicked, the address ends in #heading-6 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-7": {
+      "kind": "test",
+      "why": "the \"Disclaimers and Limitation of Liability\" link, an in-page link a visitor sees; clicked, the address ends in #heading-7 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-7'] -> #heading-7 at (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Disclaimers and Limitation of Liability']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 226,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-7'] -> #heading-7 at (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Disclaimers and Limitation of Liability']",
+          "why": "the \"Disclaimers and Limitation of Liability\" link, an in-page link a visitor sees; clicked, the address ends in #heading-7 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-8": {
+      "kind": "test",
+      "why": "the \"Linking and Third Parties\" link, an in-page link a visitor sees; clicked, the address ends in #heading-8 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-8'] -> #heading-8 at (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1] heading (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Linking and Third Parties']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 243,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-8'] -> #heading-8 at (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1] heading (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Linking and Third Parties']",
+          "why": "the \"Linking and Third Parties\" link, an in-page link a visitor sees; clicked, the address ends in #heading-8 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-9": {
+      "kind": "test",
+      "why": "the \"Use of the Reserv Claim Updates Service\" link, an in-page link a visitor sees; clicked, the address ends in #heading-9 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-9'] -> #heading-9 at (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1] heading (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Use of the Reserv Claim Updates Service']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 260,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-9'] -> #heading-9 at (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1] heading (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Use of the Reserv Claim Updates Service']",
+          "why": "the \"Use of the Reserv Claim Updates Service\" link, an in-page link a visitor sees; clicked, the address ends in #heading-9 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/legal-notice:#heading-10": {
+      "kind": "test",
+      "why": "the \"Miscellaneous\" link, an in-page link a visitor sees; clicked, the address ends in #heading-10 and its part comes into view",
+      "facts": [
+        "test anchor LegalNoticePage() clicks //a[@href='#heading-10'] -> #heading-10 at (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1] heading (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Miscellaneous']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 277,
+          "fact": "test anchor LegalNoticePage() clicks //a[@href='#heading-10'] -> #heading-10 at (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1] heading (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Miscellaneous']",
+          "why": "the \"Miscellaneous\" link, an in-page link a visitor sees; clicked, the address ends in #heading-10 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-1": {
+      "kind": "test",
+      "why": "the \"WHAT INFORMATION DO WE COLLECT?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-1 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-1'] -> #heading-1 at (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT INFORMATION DO WE COLLECT?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 294,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-1'] -> #heading-1 at (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT INFORMATION DO WE COLLECT?']",
+          "why": "the \"WHAT INFORMATION DO WE COLLECT?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-1 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-2": {
+      "kind": "test",
+      "why": "the \"HOW DO WE PROCESS YOUR INFORMATION?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-2 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-2'] -> #heading-2 at (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW DO WE PROCESS YOUR INFORMATION?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 311,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-2'] -> #heading-2 at (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW DO WE PROCESS YOUR INFORMATION?']",
+          "why": "the \"HOW DO WE PROCESS YOUR INFORMATION?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-2 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-3": {
+      "kind": "test",
+      "why": "the \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-3 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-3'] -> #heading-3 at (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 330,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-3'] -> #heading-3 at (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?']",
+          "why": "the \"WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-3 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-4": {
+      "kind": "test",
+      "why": "the \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-4 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-4'] -> #heading-4 at (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 350,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-4'] -> #heading-4 at (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?']",
+          "why": "the \"WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-4 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-5": {
+      "kind": "test",
+      "why": "the \"WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-5 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-5'] -> #heading-5 at (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 368,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-5'] -> #heading-5 at (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?']",
+          "why": "the \"WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-5 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-6": {
+      "kind": "test",
+      "why": "the \"DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-6 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-6'] -> #heading-6 at (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 387,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-6'] -> #heading-6 at (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?']",
+          "why": "the \"DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-6 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-7": {
+      "kind": "test",
+      "why": "the \"IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-7 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-7'] -> #heading-7 at (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 405,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-7'] -> #heading-7 at (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?']",
+          "why": "the \"IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-7 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-11": {
+      "kind": "test",
+      "why": "the \"DO WE MAKE UPDATES TO THIS NOTICE?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-11 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-11'] -> #heading-11 at (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1] heading (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE MAKE UPDATES TO THIS NOTICE?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 423,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-11'] -> #heading-11 at (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1] heading (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE MAKE UPDATES TO THIS NOTICE?']",
+          "why": "the \"DO WE MAKE UPDATES TO THIS NOTICE?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-11 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-12": {
+      "kind": "test",
+      "why": "the \"HOW CAN YOU CONTACT US ABOUT THIS NOTICE?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-12 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-12'] -> #heading-12 at (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1] heading (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW CAN YOU CONTACT US ABOUT THIS NOTICE?']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 440,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-12'] -> #heading-12 at (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1] heading (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW CAN YOU CONTACT US ABOUT THIS NOTICE?']",
+          "why": "the \"HOW CAN YOU CONTACT US ABOUT THIS NOTICE?\" link, an in-page link a visitor sees; clicked, the address ends in #heading-12 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-13": {
+      "kind": "test",
+      "why": "the \"CONFLICT OF INTEREST\" link, an in-page link a visitor sees; clicked, the address ends in #heading-13 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-13'] -> #heading-13 at (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1] heading (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='CONFLICT OF INTEREST']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 458,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-13'] -> #heading-13 at (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1] heading (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='CONFLICT OF INTEREST']",
+          "why": "the \"CONFLICT OF INTEREST\" link, an in-page link a visitor sees; clicked, the address ends in #heading-13 and its part comes into view"
+        }
+      ]
+    },
+    "test:anchor:/privacy-policy:#heading-14": {
+      "kind": "test",
+      "why": "the \"COMPLAINT POLICY\" link, an in-page link a visitor sees; clicked, the address ends in #heading-14 and its part comes into view",
+      "facts": [
+        "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-14'] -> #heading-14 at (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1] heading (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='COMPLAINT POLICY']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 475,
+          "fact": "test anchor PrivacyPolicyPage() clicks //a[@href='#heading-14'] -> #heading-14 at (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1] heading (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='COMPLAINT POLICY']",
+          "why": "the \"COMPLAINT POLICY\" link, an in-page link a visitor sees; clicked, the address ends in #heading-14 and its part comes into view"
+        }
+      ]
+    },
+    "test:parts:/legal-notice": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 11 parts of it; each is still there, its heading shown",
+      "facts": [
+        "test parts LegalNoticePage() has #heading-1 (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Terms of Use']; #heading-2 (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Restrictions on Access and Use']; #heading-3 (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='User Content']; #heading-4 (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Sale of Services']; #heading-5 (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Changes to the Website']; #heading-6 (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Indemnification']; #heading-7 (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Disclaimers and Limitation of Liability']; #heading-8 (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1] heading (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Linking and Third Parties']; #heading-9 (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1] heading (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Use of the Reserv Claim Updates Service']; #heading-10 (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1] heading (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Miscellaneous']; #heading-11 (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1] heading (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Contact Us']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "snapshot": "crawl/pages/legal-notice.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 492,
+          "fact": "test parts LegalNoticePage() has #heading-1 (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Terms of Use']; #heading-2 (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Restrictions on Access and Use']; #heading-3 (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='User Content']; #heading-4 (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Sale of Services']; #heading-5 (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Changes to the Website']; #heading-6 (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Indemnification']; #heading-7 (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Disclaimers and Limitation of Liability']; #heading-8 (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1] heading (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Linking and Third Parties']; #heading-9 (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1] heading (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Use of the Reserv Claim Updates Service']; #heading-10 (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1] heading (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Miscellaneous']; #heading-11 (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1] heading (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Contact Us']",
+          "why": "the crawl saw this page's in-page links lead to 11 parts of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/privacy-policy": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 14 parts of it; each is still there, its heading shown",
+      "facts": [
+        "test parts PrivacyPolicyPage() has #heading-1 (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT INFORMATION DO WE COLLECT?']; #heading-2 (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW DO WE PROCESS YOUR INFORMATION?']; #heading-3 (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?']; #heading-4 (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?']; #heading-5 (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?']; #heading-6 (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?']; #heading-7 (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?']; #heading-8 (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1] heading (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW LONG DO WE KEEP YOUR INFORMATION?']; #heading-9 (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1] heading (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW DO WE KEEP YOUR INFORMATION SAFE?']; #heading-10 (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1] heading (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='PRIVACY RIGHTS']; #heading-11 (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1] heading (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE MAKE UPDATES TO THIS NOTICE?']; #heading-12 (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1] heading (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW CAN YOU CONTACT US ABOUT THIS NOTICE?']; #heading-13 (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1] heading (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='CONFLICT OF INTEREST']; #heading-14 (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1] heading (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='COMPLAINT POLICY']"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 589,
+          "fact": "test parts PrivacyPolicyPage() has #heading-1 (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1] heading (//*[@id='heading-1'] | //a[@name='heading-1'][not(//*[@id='heading-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT INFORMATION DO WE COLLECT?']; #heading-2 (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1] heading (//*[@id='heading-2'] | //a[@name='heading-2'][not(//*[@id='heading-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW DO WE PROCESS YOUR INFORMATION?']; #heading-3 (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1] heading (//*[@id='heading-3'] | //a[@name='heading-3'][not(//*[@id='heading-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?']; #heading-4 (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1] heading (//*[@id='heading-4'] | //a[@name='heading-4'][not(//*[@id='heading-4'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?']; #heading-5 (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1] heading (//*[@id='heading-5'] | //a[@name='heading-5'][not(//*[@id='heading-5'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?']; #heading-6 (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1] heading (//*[@id='heading-6'] | //a[@name='heading-6'][not(//*[@id='heading-6'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?']; #heading-7 (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1] heading (//*[@id='heading-7'] | //a[@name='heading-7'][not(//*[@id='heading-7'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?']; #heading-8 (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1] heading (//*[@id='heading-8'] | //a[@name='heading-8'][not(//*[@id='heading-8'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW LONG DO WE KEEP YOUR INFORMATION?']; #heading-9 (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1] heading (//*[@id='heading-9'] | //a[@name='heading-9'][not(//*[@id='heading-9'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW DO WE KEEP YOUR INFORMATION SAFE?']; #heading-10 (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1] heading (//*[@id='heading-10'] | //a[@name='heading-10'][not(//*[@id='heading-10'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='PRIVACY RIGHTS']; #heading-11 (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1] heading (//*[@id='heading-11'] | //a[@name='heading-11'][not(//*[@id='heading-11'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='DO WE MAKE UPDATES TO THIS NOTICE?']; #heading-12 (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1] heading (//*[@id='heading-12'] | //a[@name='heading-12'][not(//*[@id='heading-12'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='HOW CAN YOU CONTACT US ABOUT THIS NOTICE?']; #heading-13 (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1] heading (//*[@id='heading-13'] | //a[@name='heading-13'][not(//*[@id='heading-13'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='CONFLICT OF INTEREST']; #heading-14 (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1] heading (//*[@id='heading-14'] | //a[@name='heading-14'][not(//*[@id='heading-14'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='COMPLAINT POLICY']",
+          "why": "the crawl saw this page's in-page links lead to 14 parts of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:titles-own": {
+      "kind": "test",
+      "why": "no two page types' pages shared a title in the crawl; an example of each still has its own",
+      "facts": [
+        "test titles-own HomePage(), LegalNoticePage(), ContactPage(), AboutPage(), CareersPage(), PrivacyPolicyPage()"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/SiteTest.java",
+          "line": 101,
+          "fact": "test titles-own HomePage(), LegalNoticePage(), ContactPage(), AboutPage(), CareersPage(), PrivacyPolicyPage()",
+          "why": "no two page types' pages shared a title in the crawl; an example of each still has its own"
+        }
+      ]
+    },
+    "test:not-found:/suite-builder-no-such-page-895e21d4": {
+      "kind": "test",
+      "why": "an address that cannot exist, which the crawl asked: answered 404, or a page (a soft 404, filed as a bug)",
+      "facts": [
+        "test not-found /suite-builder-no-such-page-895e21d4"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/GeneratedSmokeTest.java",
+          "line": 103,
+          "fact": "test not-found /suite-builder-no-such-page-895e21d4",
+          "why": "an address that cannot exist, which the crawl asked: answered 404, or a page (a soft 404, filed as a bug)"
+        }
+      ]
+    },
+    "run:requests": {
+      "kind": "run",
+      "why": "a suite of the team's own site: no pause, and a request answered 429 asked again after each wait; a 429 to the last fails that test",
+      "facts": [
+        "requests paced 0 ms; at 429 asked again after 3000, 9000, 27000 ms"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/core/Pace.java",
+          "line": 23,
+          "fact": "requests paced 0 ms; at 429 asked again after 3000, 9000, 27000 ms",
+          "why": "a suite of the team's own site: no pause, and a request answered 429 asked again after each wait; a 429 to the last fails that test"
+        }
+      ]
+    },
+    "ci:github:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci github quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/suite.yml",
+          "line": 45,
+          "fact": "ci github quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:github:stories": {
+      "kind": "ci",
+      "why": "the stories pipeline: when Jira calls it and when started by hand; on a push to main once the suite turns its runs on pushes on",
+      "facts": [
+        "ci github stories started on Jira, manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/stories.yml",
+          "line": 16,
+          "fact": "ci github stories started on Jira, manual",
+          "why": "the stories pipeline: when Jira calls it and when started by hand; on a push to main once the suite turns its runs on pushes on"
+        }
+      ]
+    },
+    "ci:github:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci github full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/suite.yml",
+          "line": 73,
+          "fact": "ci github full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:github:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci github audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/audit.yml",
+          "line": 36,
+          "fact": "ci github audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "ci:gitlab:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci gitlab quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 31,
+          "fact": "ci gitlab quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:gitlab:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci gitlab full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 56,
+          "fact": "ci gitlab full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:gitlab:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci gitlab audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 135,
+          "fact": "ci gitlab audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "ci:azure:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci azure quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-pipelines.yml",
+          "line": 40,
+          "fact": "ci azure quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:azure:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci azure full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-pipelines.yml",
+          "line": 74,
+          "fact": "ci azure full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:azure:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci azure audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-audit.yml",
+          "line": 24,
+          "fact": "ci azure audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "audit:SITE-02-290f68ec": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-02); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-02-290f68ec \"/help-with-existing-claim\" \"SITE-02 /help-with-existing-claim answers 404 (linked from /, /legal-notice, /contact, /about, /careers and 1 more)\": status /help-with-existing-claim broken; from / /legal-notice /contact /about /careers; more 1"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site02AuditTest.java",
+          "line": 32,
+          "fact": "audit SITE-02-290f68ec \"/help-with-existing-claim\" \"SITE-02 /help-with-existing-claim answers 404 (linked from /, /legal-notice, /contact, /about, /careers and 1 more)\": status /help-with-existing-claim broken; from / /legal-notice /contact /about /careers; more 1",
+          "why": "the crawl found it (SITE-02); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-17-3caa9f09": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-17-3caa9f09 \"/contact: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.\" \"SITE-17 /contact: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience. shares its description with pages that differ\": markup description Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.; on /contact; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site17AuditTest.java",
+          "line": 32,
+          "fact": "audit SITE-17-3caa9f09 \"/contact: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.\" \"SITE-17 /contact: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience. shares its description with pages that differ\": markup description Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.; on /contact; softer",
+          "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-17-7c0c4581": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-17-7c0c4581 \"/about: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.\" \"SITE-17 /about: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience. shares its description with pages that differ\": markup description Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.; on /about; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site17AuditTest.java",
+          "line": 49,
+          "fact": "audit SITE-17-7c0c4581 \"/about: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.\" \"SITE-17 /about: Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience. shares its description with pages that differ\": markup description Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.; on /about; softer",
+          "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-17-cbc3a284": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-17-cbc3a284 \"/legal-notice: The simplicity of a TPA with the benefits of an in-house team.\" \"SITE-17 /legal-notice: The simplicity of a TPA with the benefits of an in-house team. shares its description with pages that differ\": markup description The simplicity of a TPA with the benefits of an in-house team.; on /legal-notice; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site17AuditTest.java",
+          "line": 66,
+          "fact": "audit SITE-17-cbc3a284 \"/legal-notice: The simplicity of a TPA with the benefits of an in-house team.\" \"SITE-17 /legal-notice: The simplicity of a TPA with the benefits of an in-house team. shares its description with pages that differ\": markup description The simplicity of a TPA with the benefits of an in-house team.; on /legal-notice; softer",
+          "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-17-ec549e5d": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-17-ec549e5d \"/privacy-policy: The simplicity of a TPA with the benefits of an in-house team.\" \"SITE-17 /privacy-policy: The simplicity of a TPA with the benefits of an in-house team. shares its description with pages that differ\": markup description The simplicity of a TPA with the benefits of an in-house team.; on /privacy-policy; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site17AuditTest.java",
+          "line": 80,
+          "fact": "audit SITE-17-ec549e5d \"/privacy-policy: The simplicity of a TPA with the benefits of an in-house team.\" \"SITE-17 /privacy-policy: The simplicity of a TPA with the benefits of an in-house team. shares its description with pages that differ\": markup description The simplicity of a TPA with the benefits of an in-house team.; on /privacy-policy; softer",
+          "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-17-fe6a50e3": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-17-fe6a50e3 \"/: The simplicity of a TPA with the benefits of an in-house team.\" \"SITE-17 /: The simplicity of a TPA with the benefits of an in-house team. shares its description with pages that differ\": markup description The simplicity of a TPA with the benefits of an in-house team.; on /; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site17AuditTest.java",
+          "line": 95,
+          "fact": "audit SITE-17-fe6a50e3 \"/: The simplicity of a TPA with the benefits of an in-house team.\" \"SITE-17 /: The simplicity of a TPA with the benefits of an in-house team. shares its description with pages that differ\": markup description The simplicity of a TPA with the benefits of an in-house team.; on /; softer",
+          "why": "the crawl found it (SITE-17); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-7ea5b451": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-7ea5b451 \"x-frame-options\" \"SITE-24 x-frame-options no page sends it\": header / x-frame-options unframed"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site24AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-24-7ea5b451 \"x-frame-options\" \"SITE-24 x-frame-options no page sends it\": header / x-frame-options unframed",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-cad315d8": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-cad315d8 \"content-security-policy\" \"SITE-24 content-security-policy no page sends it\": header / content-security-policy absent"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site24AuditTest.java",
+          "line": 39,
+          "fact": "audit SITE-24-cad315d8 \"content-security-policy\" \"SITE-24 content-security-policy no page sends it\": header / content-security-policy absent",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-29-8802ab17": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-29); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-29-8802ab17 \"security.txt\" \"SITE-29 security.txt answers 404\": file /.well-known/security.txt no-contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/audit/Site29AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-29-8802ab17 \"security.txt\" \"SITE-29 security.txt answers 404\": file /.well-known/security.txt no-contact",
+          "why": "the crawl found it (SITE-29); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:broken": {
+      "kind": "audit",
+      "why": "the statuses a broken link answers, rendered so no back end decides them",
+      "facts": [
+        "audit broken 402, 404, 406, 409-428, 430-450, 452-498, 500-599"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/Audit.java",
+          "line": 30,
+          "fact": "audit broken 402, 404, 406, 409-428, 430-450, 452-498, 500-599",
+          "why": "the statuses a broken link answers, rendered so no back end decides them"
+        }
+      ]
+    },
+    "audit:version": {
+      "kind": "audit",
+      "why": "what a header announcing a version is, rendered so no back end decides it",
+      "facts": [
+        "audit version (?:^|[\\s/(]|\\bv)\\d"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/com/reserv/tests/core/Versions.java",
+          "line": 14,
+          "fact": "audit version (?:^|[\\s/(]|\\bv)\\d",
+          "why": "what a header announcing a version is, rendered so no back end decides it"
+        }
+      ]
+    },
+    "family:audit": {
+      "kind": "family",
+      "why": "a suite built with --audit: the audit tests run when asked for by name, never retried",
+      "facts": [
+        "family audit: on request; kind audit"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/framework/Family.java",
+          "line": 72,
+          "fact": "family audit: on request; kind audit",
+          "why": "a suite built with --audit: the audit tests run when asked for by name, never retried"
+        }
+      ]
+    },
+    "tests:switch": {
+      "kind": "tests",
+      "why": "every test carries a boolean disabled, written false: flipped to true, the test is skipped, never passed; a rebuild writes it false again",
+      "facts": [
+        "tests switch disabled false"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/reserv/tests/cases/signin/UserSignInTest.java",
+          "line": 28,
+          "fact": "tests switch disabled false",
+          "why": "every test carries a boolean disabled, written false: flipped to true, the test is skipped, never passed; a rebuild writes it false again"
+        }
+      ]
+    },
+    "test:link:/": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link / was 200 from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 3,
+          "fact": "test link / was 200 from /, /legal-notice, /contact",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/legal-notice": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /legal-notice was 200 from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 4,
+          "fact": "test link /legal-notice was 200 from /, /legal-notice, /contact",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/contact": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /contact was 200 from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 5,
+          "fact": "test link /contact was 200 from /, /legal-notice, /contact",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/about": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /about was 200 from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 6,
+          "fact": "test link /about was 200 from /, /legal-notice, /contact",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/careers": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /careers was 200 from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 7,
+          "fact": "test link /careers was 200 from /, /legal-notice, /contact",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/help-with-existing-claim": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 404; the link report holds it to that",
+      "facts": [
+        "test link /help-with-existing-claim was 404 from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 8,
+          "fact": "test link /help-with-existing-claim was 404 from /, /legal-notice, /contact",
+          "why": "the crawl requested it and it answered 404; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/privacy-policy": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /privacy-policy was 200 from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 9,
+          "fact": "test link /privacy-policy was 200 from /, /legal-notice, /contact",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/company/reserv-ai/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://www.linkedin.com/company/reserv-ai/ was 200 alive from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 3,
+          "fact": "test external link https://www.linkedin.com/company/reserv-ai/ was 200 alive from /, /legal-notice, /contact",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://reserv.com/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://reserv.com/ was 200 alive from /, /legal-notice, /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 4,
+          "fact": "test external link https://reserv.com/ was 200 alive from /, /legal-notice, /contact",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://ats.rippling.com/reserv/jobs": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://ats.rippling.com/reserv/jobs was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 5,
+          "fact": "test external link https://ats.rippling.com/reserv/jobs was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/posts/reserv-ai_reserv-announces-125-million-series-c-financing-activity-7457022759039033344-htDe?rcm=ACoAAB7ztakByrj15eDdj_rCBPHKcbL7gFs4yVE": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://www.linkedin.com/posts/reserv-ai_reserv-announces-125-million-series-c-financing-activity-7457022759039033344-htDe?rcm=ACoAAB7ztakByrj15eDdj_rCBPHKcbL7gFs4yVE was 200 alive from /"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 6,
+          "fact": "test external link https://www.linkedin.com/posts/reserv-ai_reserv-announces-125-million-series-c-financing-activity-7457022759039033344-htDe?rcm=ACoAAB7ztakByrj15eDdj_rCBPHKcbL7gFs4yVE was 200 alive from /",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:http://www.reserv.com/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link http://www.reserv.com/ was 200 alive from /legal-notice"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 7,
+          "fact": "test external link http://www.reserv.com/ was 200 alive from /legal-notice",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:http://www.reserv.com/contact": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link http://www.reserv.com/contact was 200 alive from /legal-notice"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 8,
+          "fact": "test external link http://www.reserv.com/contact was 200 alive from /legal-notice",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://feathery.io/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://feathery.io/ was 200 alive from /contact"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 9,
+          "fact": "test external link https://feathery.io/ was 200 alive from /contact",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://tools.google.com/dlpage/gaoptout": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://tools.google.com/dlpage/gaoptout was 200 alive from /privacy-policy"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 10,
+          "fact": "test external link https://tools.google.com/dlpage/gaoptout was 200 alive from /privacy-policy",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://adssettings.google.com/": {
+      "kind": "test",
+      "why": "it answered 302 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://adssettings.google.com/ was 302 alive from /privacy-policy"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 11,
+          "fact": "test external link https://adssettings.google.com/ was 302 alive from /privacy-policy",
+          "why": "it answered 302 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:http://optout.networkadvertising.org/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link http://optout.networkadvertising.org/ was 200 alive from /privacy-policy"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 12,
+          "fact": "test external link http://optout.networkadvertising.org/ was 200 alive from /privacy-policy",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:http://www.networkadvertising.org/mobile-choice": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link http://www.networkadvertising.org/mobile-choice was 200 alive from /privacy-policy"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 13,
+          "fact": "test external link http://www.networkadvertising.org/mobile-choice was 200 alive from /privacy-policy",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://policies.google.com/privacy": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://policies.google.com/privacy was 200 alive from /privacy-policy"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 14,
+          "fact": "test external link https://policies.google.com/privacy was 200 alive from /privacy-policy",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,4989 @@
+{
+  "tool": "suite-builder",
+  "reportVersion": 8,
+  "startUrl": "https://www.reserv.com/",
+  "origin": "https://www.reserv.com",
+  "options": {
+    "maxPages": 300,
+    "delayMs": 1000,
+    "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+    "maxConsecutiveErrors": 3,
+    "include": [],
+    "exclude": []
+  },
+  "adsBlocked": true,
+  "measured": [
+    "link.hidden",
+    "link.disabled",
+    "link.unheard",
+    "link.carousel",
+    "link.scrolled",
+    "link.covered",
+    "link.belowFold",
+    "control.disabled",
+    "control.readOnly",
+    "control.covered",
+    "control.scrolled",
+    "control.belowFold",
+    "page.reachUnknown"
+  ],
+  "robots": {
+    "url": "https://www.reserv.com/robots.txt",
+    "status": 200,
+    "source": "parsed",
+    "crawlDelaySeconds": null
+  },
+  "notFound": {
+    "url": "https://www.reserv.com/suite-builder-no-such-page-895e21d4",
+    "status": 404
+  },
+  "site": {
+    "certificate": {
+      "validTo": "2027-03-07",
+      "daysLeft": 79,
+      "names": [
+        "www.reserv.com"
+      ],
+      "matches": true,
+      "trusted": true
+    },
+    "http": {
+      "url": "http://www.reserv.com/",
+      "status": 301,
+      "to": "https://www.reserv.com/"
+    },
+    "twin": {
+      "url": "https://reserv.com/",
+      "status": 301,
+      "to": "https://www.reserv.com/"
+    },
+    "sitemap": {
+      "url": "https://www.reserv.com/sitemap.xml",
+      "status": 200,
+      "listed": 7,
+      "coverage": [
+        {
+          "pattern": "/*",
+          "listed": 6,
+          "read": 5,
+          "linked": 0,
+          "unseen": 1,
+          "unseenSample": [
+            "https://www.reserv.com/dataterms"
+          ]
+        },
+        {
+          "pattern": "/",
+          "listed": 1,
+          "read": 1,
+          "linked": 0,
+          "unseen": 0
+        }
+      ]
+    },
+    "securityTxt": {
+      "url": "https://www.reserv.com/.well-known/security.txt",
+      "status": 404
+    },
+    "images": {
+      "asked": 33,
+      "seen": 33,
+      "notOnPage": 4
+    },
+    "external": {
+      "seen": 12,
+      "answers": [
+        {
+          "url": "https://www.linkedin.com/company/reserv-ai/",
+          "status": 200
+        },
+        {
+          "url": "https://reserv.com/",
+          "status": 200,
+          "to": "https://www.reserv.com/"
+        },
+        {
+          "url": "https://ats.rippling.com/reserv/jobs",
+          "status": 200
+        },
+        {
+          "url": "https://www.linkedin.com/posts/reserv-ai_reserv-announces-125-million-series-c-financing-activity-7457022759039033344-htDe?rcm=ACoAAB7ztakByrj15eDdj_rCBPHKcbL7gFs4yVE",
+          "status": 200
+        },
+        {
+          "url": "http://www.reserv.com/",
+          "status": 200,
+          "to": "https://www.reserv.com/"
+        },
+        {
+          "url": "http://www.reserv.com/contact",
+          "status": 200,
+          "to": "https://www.reserv.com/contact"
+        },
+        {
+          "url": "https://feathery.io/",
+          "status": 200,
+          "to": "https://www.feathery.io/"
+        },
+        {
+          "url": "https://tools.google.com/dlpage/gaoptout",
+          "status": 200
+        },
+        {
+          "url": "https://adssettings.google.com/",
+          "status": 302,
+          "to": "https://ads.youtube.com/ads/preferences/getytcookie?sig=secret-removed&continue=aHR0cHM6Ly9hZHNzZXR0aW5ncy5nb29nbGUuY29tL2Fub255bW91cw==&hl=en"
+        },
+        {
+          "url": "http://optout.networkadvertising.org/",
+          "status": 200,
+          "to": "https://thenai.org/how-to-opt-out/"
+        },
+        {
+          "url": "http://www.networkadvertising.org/mobile-choice",
+          "status": 200,
+          "to": "https://thenai.org/how-to-opt-out/advertising-privacy-settings-on-mobile-devices/"
+        },
+        {
+          "url": "https://policies.google.com/privacy",
+          "status": 200
+        }
+      ]
+    }
+  },
+  "addresses": [
+    {
+      "address": "198.202.211.1",
+      "family": 4,
+      "answered": true
+    },
+    {
+      "address": "2620:cb:2000::1",
+      "family": 6,
+      "answered": false,
+      "error": "ENETUNREACH"
+    }
+  ],
+  "stopReason": "complete",
+  "discovery": {
+    "newAt": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://www.reserv.com/",
+      "finalUrl": "https://www.reserv.com/",
+      "status": 200,
+      "redirects": [],
+      "title": "We create Data Advantages for MGAs - Reserv",
+      "contentType": "text/html; charset=utf-8",
+      "depth": 0,
+      "fingerprint": {
+        "hash": "3543506eb6a5e738",
+        "paths": [
+          "div",
+          "div.page-wrapper",
+          "div.page-wrapper/div.global-styles.w-embed",
+          "div.page-wrapper/footer",
+          "div.page-wrapper/footer/div.padding-global",
+          "div.page-wrapper/footer/div.padding-global/div.container-large",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w--current.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w--current.w-inline-block/img",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.hide",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p/a",
+          "div.page-wrapper/main.main-wrapper",
+          "div.page-wrapper/main.main-wrapper/div",
+          "div.page-wrapper/main.main-wrapper/div/div",
+          "div.page-wrapper/main.main-wrapper/div/div/a",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div.w-nav-overlay",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/a.w--current.w-nav-brand",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/a.w--current.w-nav-brand/img",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/div.w-nav-button",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/div.w-nav-button/div",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/div.w-nav-button/div/svg",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/nav.w-nav-menu",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/nav.w-nav-menu/a.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/nav.w-nav-menu/a.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/div/div/div.w-nav/div/nav.w-nav-menu/a.w-nav-link",
+          "div.page-wrapper/main.main-wrapper/div/div/p.banner-text",
+          "div.page-wrapper/main.main-wrapper/section",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.padding-bottom.padding-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.padding-bottom.padding-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.spacer-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.spacer-xxlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.divider",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin/div/div.align-center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin/div/div.align-center/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin/div/div.align-center/h3.text-size-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin/div/div.align-center/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.negative-margin/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.hide.w-slider-arrow-left",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.hide.w-slider-arrow-left/div.w-icon-slider-left",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.hide.w-slider-arrow-right",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.hide.w-slider-arrow-right/div.w-icon-slider-right",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.w-round.w-slider-nav",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.w-round.w-slider-nav/div.w-active.w-slider-dot",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.w-round.w-slider-nav/div.w-slider-dot",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.w-slider-mask",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.w-slider-mask/div.w-slide",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.w-slider-mask/div.w-slide/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.w-slider/div.w-slider-mask/div.w-slider-aria-label",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center/h3.text-size-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.divider",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/h3",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/p.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/h2.text-color-black",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/h2.text-color-black/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/p.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/p.text-weight-medium/br",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/h2",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/h2.text-color-white",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/h2.text-color-white/br",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/h2.text-color-white/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/h2/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-color-gradient.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-size-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/p.text-size-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/h1.text-color-black.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/h1.text-color-black.text-weight-semibold/br",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/h1.text-color-black.text-weight-semibold/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/img"
+        ]
+      },
+      "data": [
+        {
+          "method": "POST",
+          "path": "/avljl2rk9q5pNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl",
+            "uam"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        },
+        {
+          "method": "POST",
+          "path": "/avljl2rk9q5pNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_eu",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        }
+      ],
+      "settled": {
+        "ms": 1200,
+        "networkQuiet": true,
+        "domQuiet": true
+      },
+      "marker": {
+        "kind": "heading",
+        "value": "We createData Advantages"
+      },
+      "declared": [
+        "website"
+      ],
+      "labels": [
+        "body:body",
+        "body:body_base"
+      ],
+      "headings": [
+        "We createData Advantages",
+        "Powerful Solutions",
+        "P&C Focus",
+        "Analytics and Reporting",
+        "Global Reach",
+        "AI-Driven Engine",
+        "Strategic Thought Partner",
+        "How we help",
+        "Optimal and efficient outcomes",
+        "White-glove service",
+        "AI-innovation",
+        "Broad and deep expertise",
+        "Modern technology stack",
+        "Usable, useful, and applied data",
+        "Hear fromour customers"
+      ],
+      "structure": {
+        "h1": [
+          "We createData Advantages"
+        ],
+        "main": true
+      },
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Show slide 1 of 3"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Show slide 1 of 3']",
+          "stability": "Strong"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Show slide 2 of 3"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Show slide 2 of 3']",
+          "stability": "Strong"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Show slide 3 of 3"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Show slide 3 of 3']",
+          "stability": "Strong"
+        }
+      ],
+      "roleForms": [
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "We createData Advantages",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Powerful Solutions",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "P&C Focus",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Analytics and Reporting",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Global Reach",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "AI-Driven Engine",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Strategic Thought Partner",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "How we help",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Optimal and efficient outcomes",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "White-glove service",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "AI-innovation",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Broad and deep expertise",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Modern technology stack",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Usable, useful, and applied data",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Hear fromour customers",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "button",
+          "name": "Show slide 1 of 3",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "button",
+          "name": "Show slide 2 of 3",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "button",
+          "name": "Show slide 3 of 3",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Read more details here.",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "home",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "About",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Careers",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact Sales",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Get Started",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reach Out",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reserv logo",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "reserv.com",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Complaints",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Conflict of Interest",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Privacy Policy",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Terms & Conditions",
+          "count": 1
+        }
+      ],
+      "snapshot": "pages/index.html",
+      "markup": {
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "description": "The simplicity of a TPA with the benefits of an in-house team.",
+        "copyright": {
+          "year": 2026,
+          "seen": 2026
+        }
+      },
+      "seen": [
+        {
+          "role": "link",
+          "name": "Read more details here.",
+          "url": "https://www.linkedin.com/posts/reserv-ai_reserv-announces-125-million-series-c-financing-activity-7457022759039033344-htDe?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB7ztakByrj15eDdj_rCBPHKcbL7gFs4yVE"
+        },
+        {
+          "role": "link",
+          "name": "home",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "About",
+          "url": "/about"
+        },
+        {
+          "role": "link",
+          "name": "Careers",
+          "url": "/careers"
+        },
+        {
+          "role": "link",
+          "name": "Contact Sales",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Get Started",
+          "url": "/contact"
+        },
+        {
+          "role": "button",
+          "name": "Show slide 1 of 3"
+        },
+        {
+          "role": "button",
+          "name": "Show slide 2 of 3"
+        },
+        {
+          "role": "button",
+          "name": "Show slide 3 of 3"
+        },
+        {
+          "role": "link",
+          "name": "Reach Out",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Reserv logo",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "url": "https://www.linkedin.com/company/reserv-ai/"
+        },
+        {
+          "role": "link",
+          "name": "reserv.com",
+          "url": "https://reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Complaints",
+          "url": "https://www.reserv.com/privacy-policy#heading-14"
+        },
+        {
+          "role": "link",
+          "name": "Conflict of Interest",
+          "url": "https://www.reserv.com/privacy-policy#heading-13"
+        },
+        {
+          "role": "link",
+          "name": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "role": "link",
+          "name": "Terms & Conditions",
+          "url": "/legal-notice"
+        }
+      ],
+      "load": {
+        "loadMs": 2900,
+        "headers": {
+          "strict-transport-security": "max-age=31536000",
+          "x-content-type-options": "nosniff",
+          "server": "cloudflare"
+        },
+        "software": {
+          "files": [
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F68d2b814b09a9b22962f8fd9%2F69fbad88b9413700fba7d1d1%2Freserv_mktg_prod-1.0.0.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F66ba5a08efe71070f98dd10a%2F69e6492ccd0b6d0bc38d7335%2F75dvlnwt4j-1.1.1.js",
+            "d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab/js/reservnew.3603e1f5.0ae43d1d5f3c38f4.js"
+          ],
+          "banners": [
+            "/*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t("
+          ]
+        }
+      },
+      "late": {
+        "afterMs": 2000,
+        "seen": []
+      }
+    },
+    {
+      "url": "https://www.reserv.com/legal-notice",
+      "finalUrl": "https://www.reserv.com/legal-notice",
+      "status": 200,
+      "redirects": [],
+      "title": "Legal Notice",
+      "contentType": "text/html; charset=utf-8",
+      "depth": 1,
+      "fingerprint": {
+        "hash": "b10c7030a5dd98f4",
+        "paths": [
+          "div",
+          "div.page-wrapper",
+          "div.page-wrapper/div.global-styles.w-embed",
+          "div.page-wrapper/div.w-embed",
+          "div.page-wrapper/div.w-nav",
+          "div.page-wrapper/div.w-nav/div",
+          "div.page-wrapper/div.w-nav/div.w-nav-overlay",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand/img",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div/svg",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block/div",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-nav-link",
+          "div.page-wrapper/footer",
+          "div.page-wrapper/footer/div.padding-global",
+          "div.page-wrapper/footer/div.padding-global/div.container-large",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block/img",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.hide",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w--current",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p/a",
+          "div.page-wrapper/main.main-wrapper",
+          "div.page-wrapper/main.main-wrapper/section",
+          "div.page-wrapper/main.main-wrapper/section/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/h1",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/h2",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/h2/strong",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/h3",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p/a",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/ul",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/ul/li",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/ul/li/strong",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-color-gradient.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-size-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.current.hide.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.current.hide.w-inline-block/div.text-size-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/h3"
+        ]
+      },
+      "data": [
+        {
+          "method": "POST",
+          "path": "/avljl2rk9q5pNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_eu",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        }
+      ],
+      "settled": {
+        "ms": 1100,
+        "networkQuiet": true,
+        "domQuiet": true
+      },
+      "marker": {
+        "kind": "heading",
+        "value": "Legal Notice"
+      },
+      "declared": [
+        "website"
+      ],
+      "labels": [
+        "body:body",
+        "body:body_base"
+      ],
+      "headings": [
+        "Table of contents",
+        "Legal Notice",
+        "Terms of Use",
+        "Restrictions on Access and Use",
+        "User Content",
+        "Sale of Services",
+        "Changes to the Website",
+        "Indemnification",
+        "Disclaimers and Limitation of Liability",
+        "Linking and Third Parties",
+        "Use of the Reserv Claim Updates Service",
+        "SMS Terms of Service (US Market)",
+        "Miscellaneous",
+        "Contact Us"
+      ],
+      "structure": {
+        "h1": [
+          "Legal Notice"
+        ],
+        "main": true
+      },
+      "anchors": [
+        {
+          "href": "#heading-1",
+          "text": "Terms of Use",
+          "id": "heading-1",
+          "exists": true,
+          "heading": "Terms of Use"
+        },
+        {
+          "href": "#heading-2",
+          "text": "Restrictions on Access and Use",
+          "id": "heading-2",
+          "exists": true,
+          "heading": "Restrictions on Access and Use"
+        },
+        {
+          "href": "#heading-3",
+          "text": "User Content",
+          "id": "heading-3",
+          "exists": true,
+          "heading": "User Content"
+        },
+        {
+          "href": "#heading-4",
+          "text": "Sale of Services",
+          "id": "heading-4",
+          "exists": true,
+          "heading": "Sale of Services"
+        },
+        {
+          "href": "#heading-5",
+          "text": "Changes to the Website",
+          "id": "heading-5",
+          "exists": true,
+          "heading": "Changes to the Website"
+        },
+        {
+          "href": "#heading-6",
+          "text": "Indemnification",
+          "id": "heading-6",
+          "exists": true,
+          "heading": "Indemnification"
+        },
+        {
+          "href": "#heading-7",
+          "text": "Disclaimers and Limitation of Liability",
+          "id": "heading-7",
+          "exists": true,
+          "heading": "Disclaimers and Limitation of Liability"
+        },
+        {
+          "href": "#heading-8",
+          "text": "Linking and Third Parties",
+          "id": "heading-8",
+          "exists": true,
+          "heading": "Linking and Third Parties"
+        },
+        {
+          "href": "#heading-9",
+          "text": "Use of the Reserv Claim Updates Service",
+          "id": "heading-9",
+          "exists": true,
+          "heading": "Use of the Reserv Claim Updates Service"
+        },
+        {
+          "href": "#heading-10",
+          "text": "Miscellaneous",
+          "id": "heading-10",
+          "exists": true,
+          "heading": "Miscellaneous"
+        },
+        {
+          "href": "#heading-11",
+          "text": "Contact Us",
+          "id": "heading-11",
+          "exists": true,
+          "heading": "Contact Us",
+          "covered": true
+        }
+      ],
+      "roleForms": [
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Table of contents",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Legal Notice",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Terms of Use",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Restrictions on Access and Use",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "User Content",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Sale of Services",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Changes to the Website",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Indemnification",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Disclaimers and Limitation of Liability",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Linking and Third Parties",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Use of the Reserv Claim Updates Service",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "SMS Terms of Service (US Market)",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Miscellaneous",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Contact Us",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "home",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "About",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Careers",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact Sales",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Terms of Use",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Restrictions on Access and Use",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "User Content",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Sale of Services",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Changes to the Website",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Indemnification",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Disclaimers and Limitation of Liability",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Linking and Third Parties",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Use of the Reserv Claim Updates Service",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Miscellaneous",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact Us",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "www.reserv.com",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Privacy Policy",
+          "count": 3
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "www.reserv.com/contact",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact us",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reserv logo",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "reserv.com",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Complaints",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Conflict of Interest",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Terms & Conditions",
+          "count": 1
+        }
+      ],
+      "snapshot": "pages/legal-notice.html",
+      "markup": {
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "description": "The simplicity of a TPA with the benefits of an in-house team.",
+        "copyright": {
+          "year": 2026,
+          "seen": 2026
+        }
+      },
+      "seen": [
+        {
+          "role": "link",
+          "name": "home",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "About",
+          "url": "/about"
+        },
+        {
+          "role": "link",
+          "name": "Careers",
+          "url": "/careers"
+        },
+        {
+          "role": "link",
+          "name": "Contact Sales",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Terms of Use",
+          "url": "\"#heading-1\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Restrictions on Access and Use",
+          "url": "\"#heading-2\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "User Content",
+          "url": "\"#heading-3\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Sale of Services",
+          "url": "\"#heading-4\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Changes to the Website",
+          "url": "\"#heading-5\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Indemnification",
+          "url": "\"#heading-6\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Disclaimers and Limitation of Liability",
+          "url": "\"#heading-7\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Linking and Third Parties",
+          "url": "\"#heading-8\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Use of the Reserv Claim Updates Service",
+          "url": "\"#heading-9\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Miscellaneous",
+          "url": "\"#heading-10\"",
+          "where": {
+            "in": "page",
+            "tag": "strong"
+          }
+        },
+        {
+          "role": "link",
+          "name": "Contact Us",
+          "url": "\"#heading-11\"",
+          "where": {
+            "in": "page",
+            "tag": "div"
+          }
+        },
+        {
+          "role": "link",
+          "name": "www.reserv.com",
+          "url": "http://www.reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Privacy Policy",
+          "url": "https://www.reserv.com/privacy-policy"
+        },
+        {
+          "role": "link",
+          "name": "www.reserv.com/contact",
+          "url": "http://www.reserv.com/contact"
+        },
+        {
+          "role": "link",
+          "name": "Contact us",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Reserv logo",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "url": "https://www.linkedin.com/company/reserv-ai/"
+        },
+        {
+          "role": "link",
+          "name": "reserv.com",
+          "url": "https://reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Complaints",
+          "url": "https://www.reserv.com/privacy-policy#heading-14"
+        },
+        {
+          "role": "link",
+          "name": "Conflict of Interest",
+          "url": "https://www.reserv.com/privacy-policy#heading-13"
+        },
+        {
+          "role": "link",
+          "name": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "role": "link",
+          "name": "Terms & Conditions",
+          "url": "/legal-notice"
+        }
+      ],
+      "load": {
+        "headers": {
+          "strict-transport-security": "max-age=31536000",
+          "x-content-type-options": "nosniff",
+          "server": "cloudflare"
+        },
+        "software": {
+          "files": [
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F66ba5a08efe71070f98dd10a%2F69e6492ccd0b6d0bc38d7335%2F75dvlnwt4j-1.1.1.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F68d2b814b09a9b22962f8fd9%2F69fbad88b9413700fba7d1d1%2Freserv_mktg_prod-1.0.0.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab/js/reservnew.3603e1f5.0ae43d1d5f3c38f4.js",
+            "d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js"
+          ],
+          "banners": [
+            "/*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t("
+          ]
+        }
+      },
+      "late": {
+        "afterMs": 2000,
+        "seen": []
+      }
+    },
+    {
+      "url": "https://www.reserv.com/contact",
+      "finalUrl": "https://www.reserv.com/contact",
+      "status": 200,
+      "redirects": [],
+      "title": "Contact Us - Reserv",
+      "contentType": "text/html; charset=utf-8",
+      "depth": 1,
+      "fingerprint": {
+        "hash": "086dcb047153eda1",
+        "paths": [
+          "div",
+          "div.page-wrapper",
+          "div.page-wrapper/div.global-styles.w-embed",
+          "div.page-wrapper/div.w-embed",
+          "div.page-wrapper/div.w-nav",
+          "div.page-wrapper/div.w-nav/div",
+          "div.page-wrapper/div.w-nav/div.w-nav-overlay",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand/img",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div/svg",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w--current.w-inline-block",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w--current.w-inline-block/div",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-nav-link",
+          "div.page-wrapper/footer",
+          "div.page-wrapper/footer/div.padding-global",
+          "div.page-wrapper/footer/div.padding-global/div.container-large",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block/img",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.hide",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w--current.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w--current.w-inline-block/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p/a",
+          "div.page-wrapper/main.main-wrapper",
+          "div.page-wrapper/main.main-wrapper/section",
+          "div.page-wrapper/main.main-wrapper/section/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div/div/div/div.text-size-large.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div/div/div/div.text-size-large.text-weight-medium/a.no-underline.text-color-black",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div/div/div/div.text-weight-bold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide.padding-vertical.padding-xlarge/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge/div/div/div.w-embed.w-script",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge/div/div/div.w-embed.w-script/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge/div/div/div.w-embed.w-script/div/form.feathery",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge/div/div/div.w-embed.w-script/div/form.feathery/a",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge/div/div/div.w-embed.w-script/div/form.feathery/div.px-container.styled-container",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h1.text-color-black.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h1.text-color-black.text-weight-semibold/span.text-color-gradient",
+          "div/div.grecaptcha-badge",
+          "div/div.grecaptcha-badge/div.grecaptcha-error",
+          "div/div.grecaptcha-badge/div.grecaptcha-logo",
+          "div/div.grecaptcha-badge/div.grecaptcha-logo/iframe",
+          "div/div.grecaptcha-badge/textarea.g-recaptcha-response",
+          "div/iframe"
+        ]
+      },
+      "data": [
+        {
+          "method": "POST",
+          "path": "/avljl2rk9q5pNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_eu",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        }
+      ],
+      "settled": {
+        "ms": 2800,
+        "networkQuiet": true,
+        "domQuiet": true
+      },
+      "marker": {
+        "kind": "heading",
+        "value": "Contact Sales"
+      },
+      "declared": [
+        "website"
+      ],
+      "labels": [
+        "body:body"
+      ],
+      "headings": [
+        "Contact Sales",
+        "First Name",
+        "Last Name",
+        "Email",
+        "Company",
+        "Message"
+      ],
+      "structure": {
+        "h1": [
+          "Contact Sales"
+        ],
+        "main": true
+      },
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First Name",
+            "contact_first_name"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='contact_first_name']",
+          "stability": "Strong"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name",
+            "contact_last_name"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='contact_last_name']",
+          "stability": "Strong"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email",
+            "contact_email"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='contact_email']",
+          "stability": "Strong"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company",
+            "contact_company"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@id='contact_company']",
+          "stability": "Strong"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Message",
+            "contact_message"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//textarea[@id='contact_message']",
+          "stability": "Strong"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Contact Sales"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Contact Sales']",
+          "stability": "OK"
+        }
+      ],
+      "formSends": [
+        {
+          "form": "a form",
+          "method": "get",
+          "action": "https://www.reserv.com/contact"
+        }
+      ],
+      "roleForms": [
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Contact Sales",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "First Name",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Last Name",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Email",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Company",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Message",
+          "count": 0
+        },
+        {
+          "by": "label",
+          "role": "textbox",
+          "name": "First Name",
+          "count": 1
+        },
+        {
+          "by": "label",
+          "role": "textbox",
+          "name": "Last Name",
+          "count": 1
+        },
+        {
+          "by": "label",
+          "role": "textbox",
+          "name": "Email",
+          "count": 1
+        },
+        {
+          "by": "label",
+          "role": "textbox",
+          "name": "Company",
+          "count": 1
+        },
+        {
+          "by": "label",
+          "role": "textbox",
+          "name": "Message",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "button",
+          "name": "Contact Sales",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "home",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "About",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Careers",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact Sales",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reserv logo",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "reserv.com",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Complaints",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Conflict of Interest",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Privacy Policy",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Terms & Conditions",
+          "count": 1
+        }
+      ],
+      "snapshot": "pages/contact.html",
+      "frames": [
+        {
+          "path": [
+            "//iframe[@title='reCAPTCHA']"
+          ],
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6Lcx9vAmAAAAAKnC1kO1nIdr125hCRfukaMb_R_-&co=aHR0cHM6Ly93d3cucmVzZXJ2LmNvbTo0NDM.&hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=f20mg26f90fl",
+          "sameSite": false,
+          "shown": true,
+          "title": "reCAPTCHA",
+          "width": 256,
+          "height": 60
+        },
+        {
+          "path": [
+            "(//iframe)[2]"
+          ],
+          "url": "about:blank",
+          "sameSite": true,
+          "shown": false,
+          "title": null,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "markup": {
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "description": "Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.",
+        "copyright": {
+          "year": 2026,
+          "seen": 2026
+        }
+      },
+      "seen": [
+        {
+          "role": "link",
+          "name": "home",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "About",
+          "url": "/about"
+        },
+        {
+          "role": "link",
+          "name": "Careers",
+          "url": "/careers"
+        },
+        {
+          "role": "link",
+          "name": "Contact Sales",
+          "url": "/contact"
+        },
+        {
+          "role": "textbox",
+          "name": "First Name"
+        },
+        {
+          "role": "textbox",
+          "name": "Last Name"
+        },
+        {
+          "role": "textbox",
+          "name": "Email"
+        },
+        {
+          "role": "textbox",
+          "name": "Company"
+        },
+        {
+          "role": "textbox",
+          "name": "Message"
+        },
+        {
+          "role": "button",
+          "name": "Contact Sales"
+        },
+        {
+          "role": "link",
+          "name": "Reserv logo",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "url": "https://www.linkedin.com/company/reserv-ai/"
+        },
+        {
+          "role": "link",
+          "name": "reserv.com",
+          "url": "https://reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Complaints",
+          "url": "https://www.reserv.com/privacy-policy#heading-14"
+        },
+        {
+          "role": "link",
+          "name": "Conflict of Interest",
+          "url": "https://www.reserv.com/privacy-policy#heading-13"
+        },
+        {
+          "role": "link",
+          "name": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "role": "link",
+          "name": "Terms & Conditions",
+          "url": "/legal-notice"
+        }
+      ],
+      "load": {
+        "headers": {
+          "strict-transport-security": "max-age=31536000",
+          "x-content-type-options": "nosniff",
+          "server": "cloudflare"
+        },
+        "software": {
+          "files": [
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F68d2b814b09a9b22962f8fd9%2F69fbad88b9413700fba7d1d1%2Freserv_mktg_prod-1.0.0.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F66ba5a08efe71070f98dd10a%2F69e6492ccd0b6d0bc38d7335%2F75dvlnwt4j-1.1.1.js",
+            "d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab/js/reservnew.3603e1f5.0ae43d1d5f3c38f4.js",
+            "cdn.jsdelivr.net/npm/@feathery/react@latest/umd/3466.7959ad2075886ceb1689.js"
+          ],
+          "banners": [
+            "/*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t("
+          ]
+        }
+      },
+      "late": {
+        "afterMs": 2000,
+        "seen": []
+      }
+    },
+    {
+      "url": "https://www.reserv.com/about",
+      "finalUrl": "https://www.reserv.com/about",
+      "status": 200,
+      "redirects": [],
+      "title": "Redefining the claims experience - Reserv",
+      "contentType": "text/html; charset=utf-8",
+      "depth": 1,
+      "fingerprint": {
+        "hash": "97fb5588a91845cd",
+        "paths": [
+          "div",
+          "div.page-wrapper",
+          "div.page-wrapper/div.global-styles.w-embed",
+          "div.page-wrapper/div.w-nav",
+          "div.page-wrapper/div.w-nav/div",
+          "div.page-wrapper/div.w-nav/div.w-nav-overlay",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand/img",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div/svg",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w--current.w-nav-link",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block/div",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-nav-link",
+          "div.page-wrapper/footer",
+          "div.page-wrapper/footer/div.padding-global",
+          "div.page-wrapper/footer/div.padding-global/div.container-large",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block/img",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.hide",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w--current",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p/a",
+          "div.page-wrapper/main.main-wrapper",
+          "div.page-wrapper/main.main-wrapper/section",
+          "div.page-wrapper/main.main-wrapper/section/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/p.text-size-large.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.padding-bottom.padding-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.padding-bottom.padding-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div.spacer-xxlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div/div.align-center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div/div.align-center/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div/div.align-center/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div/div.align-center/h3.text-size-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div/div.align-center/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.negative-margin/div/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.divider",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center/h3.text-size-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.align-center/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div.divider",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div/h3",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/div/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/h2.text-color-white",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/div/h2.text-color-white/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/h2.text-color-white",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/h2.text-color-white/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.padding-vertical.padding-xlarge/div/p.text-weight-bold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xxlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.divider",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-color-dark-grey.text-size-large.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-color-gradient.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-size-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/h3",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h1.text-color-black.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h1.text-color-black.text-weight-semibold/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h2.text-color-white"
+        ]
+      },
+      "data": [
+        {
+          "method": "POST",
+          "path": "/avljl2rk9q5pNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_eu",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        }
+      ],
+      "settled": {
+        "ms": 1100,
+        "networkQuiet": true,
+        "domQuiet": true
+      },
+      "marker": {
+        "kind": "location",
+        "value": "w"
+      },
+      "declared": [
+        "website"
+      ],
+      "labels": [
+        "body:body",
+        "body:body_base"
+      ],
+      "headings": [
+        "Redefining the claims experience",
+        "Why We Exist",
+        "Dated technology",
+        "Limited data",
+        "Talent drag",
+        "Poor customer service",
+        "Services and Approach",
+        "P&C Focus",
+        "Analytics and Reporting",
+        "Global Reach",
+        "AI-Driven Engine",
+        "Strategic Thought Partner",
+        "Differentiator",
+        "Optimal and efficient outcomes",
+        "AI-innovation",
+        "White-glove service",
+        "Modern technology stack",
+        "Broad and deep expertise",
+        "Usable, useful, and applied data"
+      ],
+      "structure": {
+        "h1": [
+          "Redefining the claims experience"
+        ],
+        "main": true
+      },
+      "roleForms": [
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Redefining the claims experience",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Why We Exist",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Dated technology",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Limited data",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Talent drag",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Poor customer service",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Services and Approach",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "P&C Focus",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Analytics and Reporting",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Global Reach",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "AI-Driven Engine",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Strategic Thought Partner",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Differentiator",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Optimal and efficient outcomes",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "AI-innovation",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "White-glove service",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Modern technology stack",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Broad and deep expertise",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Usable, useful, and applied data",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "home",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "About",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Careers",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact Sales",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reach Out",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reserv logo",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "reserv.com",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Complaints",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Conflict of Interest",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Privacy Policy",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Terms & Conditions",
+          "count": 1
+        }
+      ],
+      "snapshot": "pages/about.html",
+      "markup": {
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "description": "Outcomes-oriented TPA making the entire claims ecosystem more efficient, accurate, and a more humane experience.",
+        "copyright": {
+          "year": 2026,
+          "seen": 2026
+        }
+      },
+      "seen": [
+        {
+          "role": "link",
+          "name": "home",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "About",
+          "url": "/about"
+        },
+        {
+          "role": "link",
+          "name": "Careers",
+          "url": "/careers"
+        },
+        {
+          "role": "link",
+          "name": "Contact Sales",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Reach Out",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Reserv logo",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "url": "https://www.linkedin.com/company/reserv-ai/"
+        },
+        {
+          "role": "link",
+          "name": "reserv.com",
+          "url": "https://reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Complaints",
+          "url": "https://www.reserv.com/privacy-policy#heading-14"
+        },
+        {
+          "role": "link",
+          "name": "Conflict of Interest",
+          "url": "https://www.reserv.com/privacy-policy#heading-13"
+        },
+        {
+          "role": "link",
+          "name": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "role": "link",
+          "name": "Terms & Conditions",
+          "url": "/legal-notice"
+        }
+      ],
+      "load": {
+        "headers": {
+          "strict-transport-security": "max-age=31536000",
+          "x-content-type-options": "nosniff",
+          "server": "cloudflare"
+        },
+        "software": {
+          "files": [
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F66ba5a08efe71070f98dd10a%2F69e6492ccd0b6d0bc38d7335%2F75dvlnwt4j-1.1.1.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F68d2b814b09a9b22962f8fd9%2F69fbad88b9413700fba7d1d1%2Freserv_mktg_prod-1.0.0.js",
+            "d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab/js/reservnew.3603e1f5.0ae43d1d5f3c38f4.js"
+          ],
+          "banners": [
+            "/*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t("
+          ]
+        }
+      },
+      "late": {
+        "afterMs": 2000,
+        "seen": []
+      }
+    },
+    {
+      "url": "https://www.reserv.com/careers",
+      "finalUrl": "https://www.reserv.com/careers",
+      "status": 200,
+      "redirects": [],
+      "title": "Join our Squad - Reserv",
+      "contentType": "text/html; charset=utf-8",
+      "depth": 1,
+      "fingerprint": {
+        "hash": "c41c02cf59041ea1",
+        "paths": [
+          "div",
+          "div.page-wrapper",
+          "div.page-wrapper/div.global-styles.w-embed",
+          "div.page-wrapper/div.w-embed",
+          "div.page-wrapper/div.w-nav",
+          "div.page-wrapper/div.w-nav/div",
+          "div.page-wrapper/div.w-nav/div.w-nav-overlay",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand/img",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div/svg",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w--current.w-nav-link",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block/div",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-nav-link",
+          "div.page-wrapper/footer",
+          "div.page-wrapper/footer/div.padding-global",
+          "div.page-wrapper/footer/div.padding-global/div.container-large",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block/img",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.hide",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w--current",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p/a",
+          "div.page-wrapper/main.main-wrapper",
+          "div.page-wrapper/main.main-wrapper/section",
+          "div.page-wrapper/main.main-wrapper/section/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.div-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.div-block/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.div-block/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.div-block/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.div-block/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/div.button-group",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/div.button-group/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/div.button-group/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/div.button-group/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/div.button-group/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.flex-hori-right/div/p.text-color-black.text-size-large.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide/div/h2.whr-group",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide/div/ul.whr-items",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide/div/ul.whr-items/li",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide/div/ul.whr-items/li/div.whr-date",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide/div/ul.whr-items/li/div.whr-location",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.hide/div/ul.whr-items/li/h3.whr-title",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-xxlarge",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-xxsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-color-blue.text-size-large.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-color-gradient.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-size-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.divider",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div/h3",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/h3.text-color-slate-gray",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/p.text-color-white.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/img",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/p.text-weight-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h1.text-color-black.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h1.text-color-black.text-weight-semibold/span.text-color-gradient",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h2.text-color-white",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h2.text-color-white/br",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/h2.text-color-white/span.text-color-gradient"
+        ]
+      },
+      "data": [
+        {
+          "method": "POST",
+          "path": "/avljl2rk9q5pNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_eu",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        }
+      ],
+      "settled": {
+        "ms": 1100,
+        "networkQuiet": true,
+        "domQuiet": true
+      },
+      "marker": {
+        "kind": "heading",
+        "value": "Join our squad!"
+      },
+      "declared": [
+        "website"
+      ],
+      "labels": [
+        "body:body",
+        "body:body_base"
+      ],
+      "headings": [
+        "Join our squad!",
+        "Our Mission",
+        "Our Values",
+        "Automate the mundane, humanize the complex",
+        "Positively impact everyone",
+        "Create solutions not workarounds",
+        "Trust data and technology",
+        "Perks andBenefits",
+        "Premium benefits package",
+        "Generous financial perks",
+        "Competitive PTO and family leave",
+        "Remote work environment",
+        "Preferred technology hardware",
+        "Open Roles",
+        "Department",
+        "Job title"
+      ],
+      "skippedHeadings": [
+        "Department",
+        "Job title"
+      ],
+      "structure": {
+        "h1": [
+          "Join our squad!"
+        ],
+        "main": true
+      },
+      "roleForms": [
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Join our squad!",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Our Mission",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Our Values",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Automate the mundane, humanize the complex",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Positively impact everyone",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Create solutions not workarounds",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Trust data and technology",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Perks andBenefits",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Premium benefits package",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Generous financial perks",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Competitive PTO and family leave",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Remote work environment",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Preferred technology hardware",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Open Roles",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Department",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Job title",
+          "count": 0
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "home",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "About",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Careers",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact Sales",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "See Our Current Roles",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "View Now",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reach Out",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reserv logo",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "reserv.com",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Complaints",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Conflict of Interest",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Privacy Policy",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Terms & Conditions",
+          "count": 1
+        }
+      ],
+      "snapshot": "pages/careers.html",
+      "markup": {
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "description": "We are building a team that challenges convention and builds solutions that redefine the claims experience.",
+        "copyright": {
+          "year": 2026,
+          "seen": 2026
+        }
+      },
+      "seen": [
+        {
+          "role": "link",
+          "name": "home",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "About",
+          "url": "/about"
+        },
+        {
+          "role": "link",
+          "name": "Careers",
+          "url": "/careers"
+        },
+        {
+          "role": "link",
+          "name": "Contact Sales",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "See Our Current Roles",
+          "url": "https://ats.rippling.com/reserv/jobs"
+        },
+        {
+          "role": "link",
+          "name": "View Now",
+          "url": "https://ats.rippling.com/reserv/jobs"
+        },
+        {
+          "role": "link",
+          "name": "Reach Out",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Reserv logo",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "url": "https://www.linkedin.com/company/reserv-ai/"
+        },
+        {
+          "role": "link",
+          "name": "reserv.com",
+          "url": "https://reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Complaints",
+          "url": "https://www.reserv.com/privacy-policy#heading-14"
+        },
+        {
+          "role": "link",
+          "name": "Conflict of Interest",
+          "url": "https://www.reserv.com/privacy-policy#heading-13"
+        },
+        {
+          "role": "link",
+          "name": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "role": "link",
+          "name": "Terms & Conditions",
+          "url": "/legal-notice"
+        }
+      ],
+      "load": {
+        "headers": {
+          "strict-transport-security": "max-age=31536000",
+          "x-content-type-options": "nosniff",
+          "server": "cloudflare"
+        },
+        "software": {
+          "files": [
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F68d2b814b09a9b22962f8fd9%2F69fbad88b9413700fba7d1d1%2Freserv_mktg_prod-1.0.0.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F66ba5a08efe71070f98dd10a%2F69e6492ccd0b6d0bc38d7335%2F75dvlnwt4j-1.1.1.js",
+            "d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab/js/reservnew.3603e1f5.0ae43d1d5f3c38f4.js"
+          ],
+          "banners": [
+            "/*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t("
+          ]
+        }
+      },
+      "late": {
+        "afterMs": 2000,
+        "seen": []
+      }
+    },
+    {
+      "url": "https://www.reserv.com/help-with-existing-claim",
+      "finalUrl": "https://www.reserv.com/help-with-existing-claim",
+      "status": 404,
+      "redirects": [],
+      "title": "Not Found",
+      "contentType": "text/html; charset=utf-8",
+      "depth": 1,
+      "fingerprint": {
+        "hash": "0d54e3102dfc3580",
+        "paths": [
+          "div",
+          "div.page-wrapper",
+          "div.page-wrapper/div.global-styles.w-embed",
+          "div.page-wrapper/div.gradient-bg.main-wrapper",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper/div.card",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper/div.card/div",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper/div.card/div/div",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper/div.card/div/div/a.button.w-button",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper/div.card/div/div/div",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper/div.card/div/div/h3",
+          "div.page-wrapper/div.gradient-bg.main-wrapper/div.main-wrapper/div.card/div/div/img"
+        ]
+      },
+      "data": [
+        {
+          "method": "POST",
+          "path": "/nvhc9u4gxsagNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_eu",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        }
+      ],
+      "settled": {
+        "ms": 1600,
+        "networkQuiet": true,
+        "domQuiet": true
+      },
+      "canonical": "https://www.reserv.com/404",
+      "headings": [
+        "Page Not Found"
+      ],
+      "structure": {
+        "h1": [],
+        "main": false
+      },
+      "roleForms": [
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Page Not Found",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Go Home",
+          "count": 1
+        }
+      ],
+      "snapshot": "pages/help-with-existing-claim.html",
+      "markup": {
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "description": null
+      },
+      "seen": [
+        {
+          "role": "link",
+          "name": "Go Home",
+          "url": "/"
+        }
+      ],
+      "load": {
+        "headers": {
+          "strict-transport-security": "max-age=31536000",
+          "x-content-type-options": "nosniff",
+          "server": "cloudflare"
+        },
+        "software": {
+          "files": [
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F66ba5a08efe71070f98dd10a%2F69e6492ccd0b6d0bc38d7335%2F75dvlnwt4j-1.1.1.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F68d2b814b09a9b22962f8fd9%2F69fbad88b9413700fba7d1d1%2Freserv_mktg_prod-1.0.0.js",
+            "d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab/js/reservnew.3603e1f5.0ae43d1d5f3c38f4.js"
+          ],
+          "banners": [
+            "/*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t("
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://www.reserv.com/privacy-policy",
+      "finalUrl": "https://www.reserv.com/privacy-policy",
+      "status": 200,
+      "redirects": [],
+      "title": "Privacy Policy",
+      "contentType": "text/html; charset=utf-8",
+      "depth": 1,
+      "fingerprint": {
+        "hash": "635493585a91682d",
+        "paths": [
+          "div",
+          "div.page-wrapper",
+          "div.page-wrapper/div.global-styles.w-embed",
+          "div.page-wrapper/div.w-embed",
+          "div.page-wrapper/div.w-nav",
+          "div.page-wrapper/div.w-nav/div",
+          "div.page-wrapper/div.w-nav/div.w-nav-overlay",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand",
+          "div.page-wrapper/div.w-nav/div/a.w-nav-brand/img",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div",
+          "div.page-wrapper/div.w-nav/div/div.w-nav-button/div/svg",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-inline-block/div",
+          "div.page-wrapper/div.w-nav/div/nav.w-nav-menu/a.w-nav-link",
+          "div.page-wrapper/footer",
+          "div.page-wrapper/footer/div.padding-global",
+          "div.page-wrapper/footer/div.padding-global/div.container-large",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/a.w-inline-block/img",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.hide",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w--current",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/a.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/div",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/div/p/br",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p",
+          "div.page-wrapper/footer/div.padding-global/div.container-large/div/div/div/p/a",
+          "div.page-wrapper/main.main-wrapper",
+          "div.page-wrapper/main.main-wrapper/section",
+          "div.page-wrapper/main.main-wrapper/section/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.button-group.center/a.brand-gradient.hero-button.w-inline-block/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/h1",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/h1/strong",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/h2",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p/a",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p/br",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p/em",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p/strong",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/p/strong/em",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/ul",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/ul/li",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/ul/li/a",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.max-width-large/div.w-richtext/ul/li/strong",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-small",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.spacer-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-color-gradient.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-size-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div.text-weight-semibold",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.current.hide.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.current.hide.w-inline-block/div.text-size-medium",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.w-inline-block",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/a.w-inline-block/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div.margin-top.margin-xsmall/div/div/div",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div.w-embed",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/div.w-embed/svg",
+          "div.page-wrapper/main.main-wrapper/section/div.padding-global/div.container-large/div/div/div/h3"
+        ]
+      },
+      "data": [
+        {
+          "method": "POST",
+          "path": "/avljl2rk9q5pNjRhNDEyZGVjYzU2MDVkNGMwMWFkZWFi/ga/g/c",
+          "query": [
+            "v",
+            "tid",
+            "gtm",
+            "_p",
+            "gcd",
+            "npa",
+            "dma",
+            "gdid",
+            "_eu",
+            "_uip",
+            "cid",
+            "fp",
+            "frm",
+            "ngs",
+            "pscdl",
+            "rcb",
+            "sr",
+            "uaa",
+            "uab",
+            "uafvl"
+          ],
+          "status": 204,
+          "media": "text/plain"
+        }
+      ],
+      "settled": {
+        "ms": 1100,
+        "networkQuiet": true,
+        "domQuiet": true
+      },
+      "marker": {
+        "kind": "heading",
+        "value": "PRIVACY POLICY"
+      },
+      "declared": [
+        "website"
+      ],
+      "labels": [
+        "body:body"
+      ],
+      "headings": [
+        "Table of contents",
+        "PRIVACY POLICY",
+        "WHAT INFORMATION DO WE COLLECT?",
+        "HOW DO WE PROCESS YOUR INFORMATION?",
+        "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+        "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?",
+        "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?",
+        "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?",
+        "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?",
+        "HOW LONG DO WE KEEP YOUR INFORMATION?",
+        "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+        "PRIVACY RIGHTS",
+        "DO WE MAKE UPDATES TO THIS NOTICE?",
+        "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?",
+        "CONFLICT OF INTEREST",
+        "COMPLAINT POLICY"
+      ],
+      "structure": {
+        "h1": [
+          "PRIVACY POLICY"
+        ],
+        "main": true
+      },
+      "reachUnknown": 4,
+      "anchors": [
+        {
+          "href": "#heading-1",
+          "text": "WHAT INFORMATION DO WE COLLECT?",
+          "id": "heading-1",
+          "exists": true,
+          "heading": "WHAT INFORMATION DO WE COLLECT?"
+        },
+        {
+          "href": "#heading-2",
+          "text": "HOW DO WE PROCESS YOUR INFORMATION?",
+          "id": "heading-2",
+          "exists": true,
+          "heading": "HOW DO WE PROCESS YOUR INFORMATION?"
+        },
+        {
+          "href": "#heading-3",
+          "text": "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+          "id": "heading-3",
+          "exists": true,
+          "heading": "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?"
+        },
+        {
+          "href": "#heading-4",
+          "text": "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?",
+          "id": "heading-4",
+          "exists": true,
+          "heading": "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?"
+        },
+        {
+          "href": "#heading-5",
+          "text": "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?",
+          "id": "heading-5",
+          "exists": true,
+          "heading": "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?"
+        },
+        {
+          "href": "#heading-6",
+          "text": "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?",
+          "id": "heading-6",
+          "exists": true,
+          "heading": "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?"
+        },
+        {
+          "href": "#heading-7",
+          "text": "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?",
+          "id": "heading-7",
+          "exists": true,
+          "heading": "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?"
+        },
+        {
+          "href": "#heading-8",
+          "text": "HOW LONG DO WE KEEP YOUR INFORMATION?",
+          "id": "heading-8",
+          "exists": true,
+          "heading": "HOW LONG DO WE KEEP YOUR INFORMATION?",
+          "covered": true
+        },
+        {
+          "href": "#heading-9",
+          "text": "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+          "id": "heading-9",
+          "exists": true,
+          "heading": "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+          "covered": true
+        },
+        {
+          "href": "#heading-10",
+          "text": "PRIVACY RIGHTS",
+          "id": "heading-10",
+          "exists": true,
+          "heading": "PRIVACY RIGHTS",
+          "covered": true
+        },
+        {
+          "href": "#heading-11",
+          "text": "DO WE MAKE UPDATES TO THIS NOTICE?",
+          "id": "heading-11",
+          "exists": true,
+          "heading": "DO WE MAKE UPDATES TO THIS NOTICE?"
+        },
+        {
+          "href": "#heading-12",
+          "text": "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?",
+          "id": "heading-12",
+          "exists": true,
+          "heading": "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?"
+        },
+        {
+          "href": "#heading-13",
+          "text": "CONFLICT OF INTEREST",
+          "id": "heading-13",
+          "exists": true,
+          "heading": "CONFLICT OF INTEREST"
+        },
+        {
+          "href": "#heading-14",
+          "text": "COMPLAINT POLICY",
+          "id": "heading-14",
+          "exists": true,
+          "heading": "COMPLAINT POLICY"
+        },
+        {
+          "href": "https://www.reserv.com/privacy-policy#heading-14",
+          "text": "Complaints",
+          "id": "heading-14",
+          "exists": true,
+          "heading": "COMPLAINT POLICY",
+          "region": "footer"
+        },
+        {
+          "href": "https://www.reserv.com/privacy-policy#heading-13",
+          "text": "Conflict of Interest",
+          "id": "heading-13",
+          "exists": true,
+          "heading": "CONFLICT OF INTEREST",
+          "region": "footer"
+        }
+      ],
+      "roleForms": [
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "Table of contents",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "PRIVACY POLICY",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "WHAT INFORMATION DO WE COLLECT?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "HOW DO WE PROCESS YOUR INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "HOW LONG DO WE KEEP YOUR INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "PRIVACY RIGHTS",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "DO WE MAKE UPDATES TO THIS NOTICE?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "CONFLICT OF INTEREST",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "heading",
+          "name": "COMPLAINT POLICY",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "home",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "About",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Careers",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact Sales",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "WHAT INFORMATION DO WE COLLECT?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "HOW DO WE PROCESS YOUR INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "HOW LONG DO WE KEEP YOUR INFORMATION?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "PRIVACY RIGHTS",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "DO WE MAKE UPDATES TO THIS NOTICE?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "CONFLICT OF INTEREST",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "COMPLAINT POLICY",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "https://tools.google.com/dlpage/gaoptout",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Ads Settings",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "http://optout.networkadvertising.org/",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "http://www.networkadvertising.org/mobile-choice",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Google Privacy & Terms page",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "privacy@reserv.com",
+          "count": 2
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Contact us",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Reserv logo",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "reserv.com",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Complaints",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Conflict of Interest",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Privacy Policy",
+          "count": 1
+        },
+        {
+          "by": "role",
+          "role": "link",
+          "name": "Terms & Conditions",
+          "count": 1
+        }
+      ],
+      "snapshot": "pages/privacy-policy.html",
+      "markup": {
+        "lang": "en",
+        "viewport": "width=device-width, initial-scale=1",
+        "description": "The simplicity of a TPA with the benefits of an in-house team.",
+        "copyright": {
+          "year": 2026,
+          "seen": 2026
+        }
+      },
+      "notice": {
+        "lines": [
+          "PRIVACY POLICY",
+          "Last updated August 27, 2025",
+          "This Privacy Policy describes how and why we, along with our subsidiaries and affiliates (collectively referred to as “Reserv,” \"we,\" \"us,\" or \"our\"), might collect, store, use, and/or share (\"process\") your information when you use our services (\"Services\"), including but not limited to when you:",
+          "Visit our websites, mobile applications, social media pages, newsletters, or otherwise communicate with us;",
+          "Engage with us in other related ways ― including any sales, marketing, or events;",
+          "Use our online data rooms that we operate; and",
+          "Perform other activities described in this Privacy Policy.",
+          "Throughout this Privacy Policy, “Personal Information” means any information relating to an identified or identifiable individual. We are committed to ensuring the privacy and integrity of the Personal Information you share with us or we otherwise collect as we provide these Services.",
+          "Questions or concerns?",
+          "Reading this Privacy Policy will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at privacy@reserv.com.",
+          "What Personal Information do we process?\u200d",
+          "When you visit, use, or navigate our Services, we may process Personal Information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about Personal Information you disclose to us.",
+          "Do we process any sensitive Personal Information?",
+          "\u200dWe may process sensitive information in relation to our Services defined in this Privacy Policy.",
+          "Do we receive any information from third parties?\u200d",
+          "We may receive information from public databases, marketing partners, social media platforms, and other outside sources. Learn more about information collected from other sources.",
+          "How do we process your information?\u200d",
+          "We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so. Learn more about how we process your information.",
+          "In what situations and with which types of parties do we share Personal Information?\u200d",
+          "We may share information in specific situations and with specific categories of third parties. Learn more about when and with whom we share your Personal Information.",
+          "How do we keep your information safe?\u200d",
+          "We have organizational and technical processes and procedures in place to protect your Personal Information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. Learn more about how we keep your information safe.",
+          "What are your rights?\u200d",
+          "Reserv recognizes personal rights associated with regards to your Personal Information.",
+          "WHAT INFORMATION DO WE COLLECT?",
+          "Personal Information You Disclose to Us",
+          "In Short: We collect Personal Information that you provide to us through the Service or otherwise.",
+          "We collect Personal Information that you voluntarily provide to us when you interact with the Services, express an interest in obtaining information about us or our products and Services, when you participate in activities on the Services, or otherwise when you contact us.",
+          "Personal Information Provided by You",
+          "The Personal Information that we collect depends on the context of your interactions with us and the Services, the choices you make, and the products and features you use. The Personal Information we collect may include the following:",
+          "Contact data, such as your first and last name, salutation, billing and mailing address, phone number, email address, professional title, and company name.",
+          "Demographic data, such as your city, state, country of residence, and postal code.",
+          "Communications data based on our exchanges with you, including when you contact us through the Service, email, social media, or otherwise.",
+          "Details regarding first notification of loss claims and claim-related incidents.",
+          "Online identifiers and account information, such as your username and/or password for any of our websites.",
+          "Payment and transactional data, including payment card information or bank account numbers used to bill for our services and your billing and payment history.",
+          "Marketing data, such as your preferences for receiving our marketing communications and details about your engagement with them.",
+          "Professional or employment-related information if you apply for a job through our website or otherwise, such as your job title, employer information, work history, and education information, such as the schools you attended.",
+          "Other data not specifically listed here, which we will use as described in this Privacy Policy or as otherwise disclosed at the time of collection.",
+          "Information Automatically Collected",
+          "In Short: Some information — such as your Internet Protocol (IP) address and/or browser and device characteristics — is collected automatically when you visit our Services.",
+          "Reserv Claim Update Service: Reserv does not collect, track, or access location data from a user's mobile device through SMS, push notifications, background services, or any other automated method of interaction with the device. We only collect location information relevant to a specific insurance claim if and when it is explicitly and voluntarily provided by the user during the claims submission process.",
+          "We automatically collect certain information when you visit, use, or navigate the Services. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our Services, and other technical information. This information is primarily needed to maintain the security and operation of our Services, and for our internal analytics and reporting purposes.",
+          "Like many businesses, we also collect information through cookies and similar technologies.",
+          "The information we automatically collect includes:",
+          "Device and Usage Data. Device and usage data is service-related, diagnostic, usage, and performance information our servers automatically collect when you access or use our Services and which we record in log files. Depending on how you interact with us, this log data may include your IP address, device information, and browser type.",
+          "Internet activity or electronic network activity information that we collect about your interaction with our websites, emails, and other online content, such as the pages you viewed, emails you opened, links you clicked, how long you spent on a page, navigation paths between pages or screens, information about your activity, your preferences, access times, and duration of access.",
+          "General location data when you authorize the Service to access your device’s location.",
+          "Communication interaction data such as your interactions with our email, chat messages, voicemail, text, or other communications (e.g., whether you open and/or forward emails) – we may do this through use of pixel tags (which are also known as clear GIFs), which may be embedded invisibly in our emails.",
+          "Information Collected From Other Sources",
+          "In Short: We may collect limited data from public databases, marketing partners, social media platforms, and other outside sources.",
+          "In order to enhance our ability to provide services to you and update our records, we may obtain information about you from other sources, such as public databases, joint marketing partners, affiliate programs, data providers, social media platforms, and from other third parties. This information includes mailing addresses, job titles, email addresses, phone numbers, intent data (or user behavior data), Internet Protocol (IP) addresses, and vehicle history information. If you interact with us on a social media platform using your social media account (e.g., Facebook or Twitter), we receive Personal Information about you such as your name, email address, and gender. Any Personal Information that we collect from your social media account depends on your social media account's privacy settings.",
+          "HOW DO WE PROCESS YOUR INFORMATION?",
+          "In Short: We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent.",
+          "We process your Personal Information for a variety of reasons, depending on how you interact with our Services, including:",
+          "To deliver and facilitate delivery of services to the user. We may process your information to provide you with the requested service.",
+          "To respond to user inquiries/offer support to users. We may process your information to respond to your inquiries and solve any potential issues you might have with the requested service.",
+          "To send administrative information to you. We may process your information to send you details about our products and services, changes to our terms and policies, and other similar information.",
+          "To request feedback. We may process your information when necessary to request feedback and to contact you about your use of our Services.",
+          "To send you marketing and promotional communications. We may process the Personal Information you send to us for our marketing purposes, if this is in accordance with your marketing preferences. You can opt out of our marketing emails at any time. For more information, see \"WHAT ARE YOUR PRIVACY RIGHTS?\" below).",
+          "To protect our Services. We may process your information as part of our efforts to keep our Services safe and secure, including fraud monitoring and prevention.",
+          "To identify usage trends. We may process information about how you use our Services to better understand how they are being used so we can improve them.",
+          "To determine the effectiveness of our marketing and promotional campaigns. We may process your information to better understand how to provide marketing and promotional campaigns that are most relevant to you.",
+          "To save or protect an individual's vital interest. We may process your information when necessary to save or protect an individual’s vital interest, such as to prevent harm.",
+          "To comply with applicable laws. We may use your Personal Information to comply with applicable laws, lawful requests, and legal process, such as to respond to subpoenas, investigations or requests from, or coorperate with governmental authorities; protect our, your, or others’ rights, privacy, safety or property (including making and defending legal claims); audit our internal process for compliance with legal and contractual requirements or our internal policies; enforce terms and conditions that govern the Service; and prevent, identify, investigate, and deter fraudulent, harmful, unauthorized, unethical, or illegal activity, including cyberattacks and identity theft.",
+          "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+          "In Short: We only process your Personal Information when we believe it is necessary and we have a valid legal reason (i.e., legal basis) to do so under applicable law, like with your consent, to comply with laws, to provide you with services to enter into or fulfill our contractual obligations, to protect your rights, or to fulfill our legitimate business interests.",
+          "The General Data Protection Regulation (GDPR) and UK GDPR require us to explain the valid legal bases we rely on in order to process your Personal Information. As such, we may rely on the following legal bases to process your Personal Information:",
+          "Consent. We may process your information if you have gi"
+        ],
+        "cut": 18673
+      },
+      "seen": [
+        {
+          "role": "link",
+          "name": "home",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "About",
+          "url": "/about"
+        },
+        {
+          "role": "link",
+          "name": "Careers",
+          "url": "/careers"
+        },
+        {
+          "role": "link",
+          "name": "Contact Sales",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "WHAT INFORMATION DO WE COLLECT?",
+          "url": "\"#heading-1\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "HOW DO WE PROCESS YOUR INFORMATION?",
+          "url": "\"#heading-2\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+          "url": "\"#heading-3\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?",
+          "url": "\"#heading-4\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?",
+          "url": "\"#heading-5\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?",
+          "url": "\"#heading-6\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?",
+          "url": "\"#heading-7\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "HOW LONG DO WE KEEP YOUR INFORMATION?",
+          "url": "\"#heading-8\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+          "url": "\"#heading-9\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "PRIVACY RIGHTS",
+          "url": "\"#heading-10\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "DO WE MAKE UPDATES TO THIS NOTICE?",
+          "url": "\"#heading-11\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?",
+          "url": "\"#heading-12\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "CONFLICT OF INTEREST",
+          "url": "\"#heading-13\"",
+          "where": {
+            "in": "page",
+            "tag": "a"
+          }
+        },
+        {
+          "role": "link",
+          "name": "COMPLAINT POLICY",
+          "url": "\"#heading-14\"",
+          "where": {
+            "in": "page",
+            "tag": "h2"
+          }
+        },
+        {
+          "role": "link",
+          "name": "https://tools.google.com/dlpage/gaoptout",
+          "url": "https://tools.google.com/dlpage/gaoptout"
+        },
+        {
+          "role": "link",
+          "name": "Ads Settings",
+          "url": "https://adssettings.google.com/"
+        },
+        {
+          "role": "link",
+          "name": "http://optout.networkadvertising.org/",
+          "url": "http://optout.networkadvertising.org/"
+        },
+        {
+          "role": "link",
+          "name": "http://www.networkadvertising.org/mobile-choice",
+          "url": "http://www.networkadvertising.org/mobile-choice"
+        },
+        {
+          "role": "link",
+          "name": "Google Privacy & Terms page",
+          "url": "https://policies.google.com/privacy"
+        },
+        {
+          "role": "link",
+          "name": "privacy@reserv.com",
+          "url": "mailto:privacy@reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Contact us",
+          "url": "/contact"
+        },
+        {
+          "role": "link",
+          "name": "Reserv logo",
+          "url": "/"
+        },
+        {
+          "role": "link",
+          "name": "Visit us at LinkedIn",
+          "url": "https://www.linkedin.com/company/reserv-ai/"
+        },
+        {
+          "role": "link",
+          "name": "reserv.com",
+          "url": "https://reserv.com"
+        },
+        {
+          "role": "link",
+          "name": "Complaints",
+          "url": "https://www.reserv.com/privacy-policy#heading-14"
+        },
+        {
+          "role": "link",
+          "name": "Conflict of Interest",
+          "url": "https://www.reserv.com/privacy-policy#heading-13"
+        },
+        {
+          "role": "link",
+          "name": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "role": "link",
+          "name": "Terms & Conditions",
+          "url": "/legal-notice"
+        }
+      ],
+      "load": {
+        "headers": {
+          "strict-transport-security": "max-age=31536000",
+          "x-content-type-options": "nosniff",
+          "server": "cloudflare"
+        },
+        "software": {
+          "files": [
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F66ba5a08efe71070f98dd10a%2F69e6492ccd0b6d0bc38d7335%2F75dvlnwt4j-1.1.1.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab%2F68d2b814b09a9b22962f8fd9%2F69fbad88b9413700fba7d1d1%2Freserv_mktg_prod-1.0.0.js",
+            "d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js",
+            "cdn.prod.website-files.com/64a412decc5605d4c01adeab/js/reservnew.3603e1f5.0ae43d1d5f3c38f4.js"
+          ],
+          "banners": [
+            "/*! jQuery v3.5.1 | (c) JS Foundation and other contributors | jquery.org/license */\n!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t("
+          ]
+        }
+      },
+      "late": {
+        "afterMs": 2000,
+        "seen": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.linkedin.com/posts/reserv-ai_reserv-announces-125-million-series-c-financing-activity-7457022759039033344-htDe?rcm=ACoAAB7ztakByrj15eDdj_rCBPHKcbL7gFs4yVE",
+      "href": "https://www.linkedin.com/posts/reserv-ai_reserv-announces-125-million-series-c-financing-activity-7457022759039033344-htDe?utm_source=share&utm_medium=member_desktop&rcm=ACoAAB7ztakByrj15eDdj_rCBPHKcbL7gFs4yVE",
+      "text": "Read more details here.",
+      "external": true,
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "home",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Get Started",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Reach Out",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "Reserv logo",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/help-with-existing-claim",
+      "href": "/help-with-existing-claim",
+      "text": "Help with your existing claim",
+      "external": false,
+      "region": "footer",
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.linkedin.com/company/reserv-ai/",
+      "href": "https://www.linkedin.com/company/reserv-ai/",
+      "text": "Visit us at LinkedIn",
+      "external": true,
+      "region": "footer",
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://reserv.com/",
+      "href": "https://reserv.com",
+      "text": "reserv.com",
+      "external": true,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-14",
+      "text": "Complaints",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-13",
+      "text": "Conflict of Interest",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy Policy",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "/legal-notice",
+      "text": "Terms & Conditions",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "home",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#",
+      "text": "Heading 2",
+      "external": false,
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-1",
+      "text": "Terms of Use",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-2",
+      "text": "Restrictions on Access and Use",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-3",
+      "text": "User Content",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-4",
+      "text": "Sale of Services",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-5",
+      "text": "Changes to the Website",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-6",
+      "text": "Indemnification",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-7",
+      "text": "Disclaimers and Limitation of Liability",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-8",
+      "text": "Linking and Third Parties",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-9",
+      "text": "Use of the Reserv Claim Updates Service",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-10",
+      "text": "Miscellaneous",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "#heading-11",
+      "text": "Contact Us",
+      "external": false,
+      "covered": true
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "http://www.reserv.com/",
+      "href": "http://www.reserv.com",
+      "text": "www.reserv.com",
+      "external": true
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy",
+      "text": "Privacy Policy",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "http://www.reserv.com/contact",
+      "href": "http://www.reserv.com/contact",
+      "text": "www.reserv.com/contact",
+      "external": true
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact us",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "Reserv logo",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/help-with-existing-claim",
+      "href": "/help-with-existing-claim",
+      "text": "Help with your existing claim",
+      "external": false,
+      "region": "footer",
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.linkedin.com/company/reserv-ai/",
+      "href": "https://www.linkedin.com/company/reserv-ai/",
+      "text": "Visit us at LinkedIn",
+      "external": true,
+      "region": "footer",
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://reserv.com/",
+      "href": "https://reserv.com",
+      "text": "reserv.com",
+      "external": true,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-14",
+      "text": "Complaints",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-13",
+      "text": "Conflict of Interest",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy Policy",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/legal-notice",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "/legal-notice",
+      "text": "Terms & Conditions",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "home",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://feathery.io/",
+      "href": "https://feathery.io",
+      "text": "",
+      "external": true,
+      "hidden": true,
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "Reserv logo",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/help-with-existing-claim",
+      "href": "/help-with-existing-claim",
+      "text": "Help with your existing claim",
+      "external": false,
+      "region": "footer",
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.linkedin.com/company/reserv-ai/",
+      "href": "https://www.linkedin.com/company/reserv-ai/",
+      "text": "Visit us at LinkedIn",
+      "external": true,
+      "region": "footer",
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://reserv.com/",
+      "href": "https://reserv.com",
+      "text": "reserv.com",
+      "external": true,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-14",
+      "text": "Complaints",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-13",
+      "text": "Conflict of Interest",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy Policy",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/contact",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "/legal-notice",
+      "text": "Terms & Conditions",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "home",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Reach Out",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "Reserv logo",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/help-with-existing-claim",
+      "href": "/help-with-existing-claim",
+      "text": "Help with your existing claim",
+      "external": false,
+      "region": "footer",
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.linkedin.com/company/reserv-ai/",
+      "href": "https://www.linkedin.com/company/reserv-ai/",
+      "text": "Visit us at LinkedIn",
+      "external": true,
+      "region": "footer",
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://reserv.com/",
+      "href": "https://reserv.com",
+      "text": "reserv.com",
+      "external": true,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-14",
+      "text": "Complaints",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-13",
+      "text": "Conflict of Interest",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy Policy",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/about",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "/legal-notice",
+      "text": "Terms & Conditions",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "home",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://ats.rippling.com/reserv/jobs",
+      "href": "https://ats.rippling.com/reserv/jobs",
+      "text": "See Our Current Roles",
+      "external": true,
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://ats.rippling.com/reserv/jobs",
+      "href": "https://ats.rippling.com/reserv/jobs",
+      "text": "View Now",
+      "external": true,
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Reach Out",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "Reserv logo",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/help-with-existing-claim",
+      "href": "/help-with-existing-claim",
+      "text": "Help with your existing claim",
+      "external": false,
+      "region": "footer",
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.linkedin.com/company/reserv-ai/",
+      "href": "https://www.linkedin.com/company/reserv-ai/",
+      "text": "Visit us at LinkedIn",
+      "external": true,
+      "region": "footer",
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://reserv.com/",
+      "href": "https://reserv.com",
+      "text": "reserv.com",
+      "external": true,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-14",
+      "text": "Complaints",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-13",
+      "text": "Conflict of Interest",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy Policy",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/careers",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "/legal-notice",
+      "text": "Terms & Conditions",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/help-with-existing-claim",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "Go Home",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "home",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "header"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#",
+      "text": "Heading 2",
+      "external": false,
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-1",
+      "text": "WHAT INFORMATION DO WE COLLECT?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-2",
+      "text": "HOW DO WE PROCESS YOUR INFORMATION?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-3",
+      "text": "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-4",
+      "text": "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-5",
+      "text": "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-6",
+      "text": "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-7",
+      "text": "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-8",
+      "text": "HOW LONG DO WE KEEP YOUR INFORMATION?",
+      "external": false,
+      "covered": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-9",
+      "text": "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+      "external": false,
+      "covered": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-10",
+      "text": "PRIVACY RIGHTS",
+      "external": false,
+      "covered": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-11",
+      "text": "DO WE MAKE UPDATES TO THIS NOTICE?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-12",
+      "text": "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-13",
+      "text": "CONFLICT OF INTEREST",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "#heading-14",
+      "text": "COMPLAINT POLICY",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://tools.google.com/dlpage/gaoptout",
+      "href": "https://tools.google.com/dlpage/gaoptout",
+      "text": "https://tools.google.com/dlpage/gaoptout",
+      "external": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://adssettings.google.com/",
+      "href": "https://adssettings.google.com/",
+      "text": "Ads Settings",
+      "external": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "http://optout.networkadvertising.org/",
+      "href": "http://optout.networkadvertising.org/",
+      "text": "http://optout.networkadvertising.org/",
+      "external": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "http://www.networkadvertising.org/mobile-choice",
+      "href": "http://www.networkadvertising.org/mobile-choice",
+      "text": "http://www.networkadvertising.org/mobile-choice",
+      "external": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://policies.google.com/privacy",
+      "href": "https://policies.google.com/privacy",
+      "text": "Google Privacy & Terms page",
+      "external": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact us",
+      "external": false
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "Reserv logo",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/help-with-existing-claim",
+      "href": "/help-with-existing-claim",
+      "text": "Help with your existing claim",
+      "external": false,
+      "region": "footer",
+      "hidden": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.linkedin.com/company/reserv-ai/",
+      "href": "https://www.linkedin.com/company/reserv-ai/",
+      "text": "Visit us at LinkedIn",
+      "external": true,
+      "region": "footer",
+      "newTab": true
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://reserv.com/",
+      "href": "https://reserv.com",
+      "text": "reserv.com",
+      "external": true,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-14",
+      "text": "Complaints",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-13",
+      "text": "Conflict of Interest",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy Policy",
+      "external": false,
+      "region": "footer"
+    },
+    {
+      "from": "https://www.reserv.com/privacy-policy",
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "/legal-notice",
+      "text": "Terms & Conditions",
+      "external": false,
+      "region": "footer"
+    }
+  ],
+  "notCrawled": [],
+  "build": {
+    "commit": "9ad35b33a5d104bec535dc5ab19293c642facc39",
+    "branch": "main"
+  },
+  "crawledAt": "2026-12-17T17:37:07.348Z"
+}

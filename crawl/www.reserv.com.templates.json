@@ -1,0 +1,525 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://www.reserv.com/",
+  "origin": "https://www.reserv.com",
+  "pagesRead": 6,
+  "menu": [
+    {
+      "to": "https://www.reserv.com/about",
+      "href": "/about",
+      "text": "About",
+      "region": "header",
+      "seenOn": "https://www.reserv.com/",
+      "template": "about"
+    },
+    {
+      "to": "https://www.reserv.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "region": "header",
+      "seenOn": "https://www.reserv.com/",
+      "template": "careers"
+    },
+    {
+      "to": "https://www.reserv.com/contact",
+      "href": "/contact",
+      "text": "Contact Sales",
+      "region": "header",
+      "seenOn": "https://www.reserv.com/",
+      "template": "contact"
+    },
+    {
+      "to": "https://www.reserv.com/help-with-existing-claim",
+      "href": "/help-with-existing-claim",
+      "text": "Help with your existing claim",
+      "hidden": true,
+      "region": "footer",
+      "seenOn": "https://www.reserv.com/",
+      "template": null
+    },
+    {
+      "to": "https://www.reserv.com/privacy-policy",
+      "href": "https://www.reserv.com/privacy-policy#heading-14",
+      "spellings": [
+        "https://www.reserv.com/privacy-policy#heading-13",
+        "/privacy-policy"
+      ],
+      "text": "Complaints",
+      "region": "footer",
+      "seenOn": "https://www.reserv.com/",
+      "template": "privacy-policy"
+    },
+    {
+      "to": "https://www.reserv.com/legal-notice",
+      "href": "/legal-notice",
+      "text": "Terms & Conditions",
+      "region": "footer",
+      "seenOn": "https://www.reserv.com/",
+      "template": "legal-notice"
+    },
+    {
+      "to": "https://www.reserv.com/",
+      "href": "/",
+      "text": "home",
+      "region": "header",
+      "seenOn": "https://www.reserv.com/legal-notice",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://www.reserv.com/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "We create Data Advantages for MGAs - Reserv",
+      "sharedHeadings": [
+        "We createData Advantages",
+        "Powerful Solutions",
+        "P&C Focus",
+        "Analytics and Reporting",
+        "Global Reach",
+        "AI-Driven Engine",
+        "Strategic Thought Partner",
+        "How we help",
+        "Optimal and efficient outcomes",
+        "White-glove service",
+        "AI-innovation",
+        "Broad and deep expertise",
+        "Modern technology stack",
+        "Usable, useful, and applied data",
+        "Hear fromour customers"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Show slide 1 of 3"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Show slide 1 of 3']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Show slide 2 of 3"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Show slide 2 of 3']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Show slide 3 of 3"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Show slide 3 of 3']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "legal-notice",
+      "name": "LegalNoticePage",
+      "urlPatterns": [
+        "/legal-notice"
+      ],
+      "pages": [
+        "https://www.reserv.com/legal-notice"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Legal Notice",
+      "sharedHeadings": [
+        "Table of contents",
+        "Legal Notice",
+        "Terms of Use",
+        "Restrictions on Access and Use",
+        "User Content",
+        "Sale of Services",
+        "Changes to the Website",
+        "Indemnification",
+        "Disclaimers and Limitation of Liability",
+        "Linking and Third Parties",
+        "Use of the Reserv Claim Updates Service",
+        "SMS Terms of Service (US Market)",
+        "Miscellaneous",
+        "Contact Us"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /privacy-policy, shares 89% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "contact",
+      "name": "ContactPage",
+      "urlPatterns": [
+        "/contact"
+      ],
+      "pages": [
+        "https://www.reserv.com/contact"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Contact Us - Reserv",
+      "sharedHeadings": [
+        "Contact Sales",
+        "First Name",
+        "Last Name",
+        "Email",
+        "Company",
+        "Message"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First Name",
+            "contact_first_name"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='contact_first_name']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name",
+            "contact_last_name"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='contact_last_name']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/contact"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Email",
+            "contact_email"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='contact_email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company",
+            "contact_company"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//input[@id='contact_company']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/contact"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Message",
+            "contact_message"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//textarea[@id='contact_message']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/contact"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Contact Sales"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Contact Sales']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://www.reserv.com/contact"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal-notice, shares 36% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://www.reserv.com/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Redefining the claims experience - Reserv",
+      "sharedHeadings": [
+        "Redefining the claims experience",
+        "Why We Exist",
+        "Dated technology",
+        "Limited data",
+        "Talent drag",
+        "Poor customer service",
+        "Services and Approach",
+        "P&C Focus",
+        "Analytics and Reporting",
+        "Global Reach",
+        "AI-Driven Engine",
+        "Strategic Thought Partner",
+        "Differentiator",
+        "Optimal and efficient outcomes",
+        "AI-innovation",
+        "White-glove service",
+        "Modern technology stack",
+        "Broad and deep expertise",
+        "Usable, useful, and applied data"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /, shares 48% of its layout and 48% of its headings)"
+      }
+    },
+    {
+      "id": "careers",
+      "name": "CareersPage",
+      "urlPatterns": [
+        "/careers"
+      ],
+      "pages": [
+        "https://www.reserv.com/careers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Join our Squad - Reserv",
+      "sharedHeadings": [
+        "Join our squad!",
+        "Our Mission",
+        "Our Values",
+        "Automate the mundane, humanize the complex",
+        "Positively impact everyone",
+        "Create solutions not workarounds",
+        "Trust data and technology",
+        "Perks andBenefits",
+        "Premium benefits package",
+        "Generous financial perks",
+        "Competitive PTO and family leave",
+        "Remote work environment",
+        "Preferred technology hardware",
+        "Open Roles"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /about, shares 55% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "name": "PrivacyPolicyPage",
+      "urlPatterns": [
+        "/privacy-policy"
+      ],
+      "pages": [
+        "https://www.reserv.com/privacy-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy",
+      "sharedHeadings": [
+        "Table of contents",
+        "PRIVACY POLICY",
+        "WHAT INFORMATION DO WE COLLECT?",
+        "HOW DO WE PROCESS YOUR INFORMATION?",
+        "WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?",
+        "WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?",
+        "WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?",
+        "DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?",
+        "IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?",
+        "HOW LONG DO WE KEEP YOUR INFORMATION?",
+        "HOW DO WE KEEP YOUR INFORMATION SAFE?",
+        "PRIVACY RIGHTS",
+        "DO WE MAKE UPDATES TO THIS NOTICE?",
+        "HOW CAN YOU CONTACT US ABOUT THIS NOTICE?",
+        "CONFLICT OF INTEREST",
+        "COMPLAINT POLICY"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /legal-notice, shares 89% of its layout and 7% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://www.reserv.com/help-with-existing-claim",
+      "reason": "answered 404 (a broken link)"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "brokenLinks": [
+    {
+      "url": "https://www.reserv.com/help-with-existing-claim",
+      "status": 404,
+      "linkedFrom": [
+        "https://www.reserv.com/",
+        "https://www.reserv.com/legal-notice",
+        "https://www.reserv.com/contact",
+        "https://www.reserv.com/about",
+        "https://www.reserv.com/careers"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "SITE-02",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "1 broken link in a closed part of the page: the site links to an address that answers an error",
+      "where": [
+        {
+          "url": "https://www.reserv.com/help-with-existing-claim",
+          "says": "answered 404; linked from /, /legal-notice, /contact, /about, /careers and 1 more",
+          "link": {
+            "paths": [
+              "/help-with-existing-claim"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/",
+              "/legal-notice",
+              "/contact",
+              "/about",
+              "/careers"
+            ],
+            "more": 1,
+            "why": "broken"
+          }
+        }
+      ],
+      "why": "Each is linked only from a part of the page that is closed when it loads (a tab, an answer or a menu that opens on a click, a link shown on hover), on a page that shows a visitor what opens it: a closed part a visitor opens is as much the page as an open one. A visitor who opens it and follows one of these links reaches an error instead of the page promised.",
+      "fix": "Point each link at a page that exists, or bring the page back (or redirect its old address to where it went)."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "5 pages share a description with pages that differ",
+      "where": [
+        {
+          "url": "https://www.reserv.com/",
+          "says": "shares `The simplicity of a TPA with the benefits of an in-house...`"
+        },
+        {
+          "url": "https://www.reserv.com/legal-notice",
+          "says": "shares `The simplicity of a TPA with the benefits of an in-house...`"
+        },
+        {
+          "url": "https://www.reserv.com/privacy-policy",
+          "says": "shares `The simplicity of a TPA with the benefits of an in-house...`"
+        },
+        {
+          "url": "https://www.reserv.com/contact",
+          "says": "shares `Outcomes-oriented TPA making the entire claims ecosystem...`"
+        },
+        {
+          "url": "https://www.reserv.com/about",
+          "says": "shares `Outcomes-oriented TPA making the entire claims ecosystem...`"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "2 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.reserv.com/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)"
+        },
+        {
+          "url": "https://www.reserv.com/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)"
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Content-Security-Policy."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://www.reserv.com/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    }
+  ]
+}
